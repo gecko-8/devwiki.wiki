@@ -1,3 +1,4 @@
 Here you'll find tips on various software tools.
 
-[ZSH](https://github.com/gecko-8/devwiki/wiki/ZSH)
+[GIT](https://github.com/gecko-8/devwiki/wiki/GIT)  
+[ZSH](https://github.com/gecko-8/devwiki/wiki/ZSH)  
