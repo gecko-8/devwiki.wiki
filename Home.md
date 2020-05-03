@@ -5,4 +5,5 @@ Welcome to my personal dev wiki! This is where I keep track of various bits and 
 ## Categories
 
 [Hosting](https://github.com/gecko-8/devwiki/wiki/Hosting)
+
 [Software](https://github.com/gecko-8/devwiki/wiki/Software)
