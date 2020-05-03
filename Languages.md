@@ -1,1 +1,1 @@
-[Javascript](wiki/Javascript)
+[Javascript](https://github.com/gecko-8/devwiki/wiki/Javascript)
