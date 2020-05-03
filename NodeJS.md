@@ -1,4 +1,4 @@
 # General
-[Code](https://github.com/gecko-8/devwiki/wiki/NodeJSCode)
+[Cheatsheet](https://github.com/gecko-8/devwiki/wiki/NodeJS_Cheatsheet)
 
 # Libraries
