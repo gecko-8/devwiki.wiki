@@ -1,0 +1,1 @@
+[Javascript](wiki/Javascript)
