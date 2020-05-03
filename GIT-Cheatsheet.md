@@ -9,6 +9,11 @@
 ## Add Commit for Selected Changes
 ```git commit -m "<commit message>"```
 
+## Push Commits to Remote
+**Note:** Branch name should match your currently checkout out branch.  
+**Note:** Remote name is typically "origin" but could be anything if you have multiple remotes setup.  
+```git push <remote name> <branch name>```
+
 # Branch Management
 
 ## List Branches
