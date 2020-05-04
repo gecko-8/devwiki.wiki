@@ -9,12 +9,12 @@
 # Images
 
 ## List All Images
-```docker image ls
+```docker image ls```
 
 # Volumes
 
 ## List All Images
-```docker volume ls
+```docker volume ls```
 
 # General
 
