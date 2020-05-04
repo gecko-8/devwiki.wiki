@@ -29,3 +29,8 @@
 **Note:** This basically combines the Create New Branch and Checkout Branch commands.
 
 ```git checkout -b <branch name>```
+
+# Stashes
+
+## Create Stash With All Untracked Files
+```git stash --include-untracked```
