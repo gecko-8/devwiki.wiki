@@ -9,3 +9,8 @@
 # Images
 
 # Volumes
+
+# General
+
+## Check Docker Time
+```docker run -t node date```
