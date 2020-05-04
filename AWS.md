@@ -1,1 +1,8 @@
-Here you'll find information on AWS.
+# General
+
+[Troubleshooting](https://github.com/gecko-8/devwiki/wiki/AWS-Troubleshooting)
+
+# Credentials
+
+## Local  
+Windows: C:\Users\<user>\.aws\credentials
