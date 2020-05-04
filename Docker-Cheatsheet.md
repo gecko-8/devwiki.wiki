@@ -6,6 +6,9 @@
 ## List All Containers
 ```docker container ls -a```
 
+## View Container Logs
+```docker container logs <container id>```
+
 # Images
 
 ## List All Images
