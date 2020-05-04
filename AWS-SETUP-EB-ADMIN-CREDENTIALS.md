@@ -1,3 +1,4 @@
+# Create the User  
 1. Log in the AWS console.
 1. Open IAM.
 1. Click on Users.
@@ -17,7 +18,9 @@
 1. Click Next.
 1. Click Create user.
 1. Download the .csv file with the credentials.
-1. On your computer, find the "credentials" file in your .aws folder (C:\users\<username>\.aws on Windows).
+
+# Add the Credentials On Your Computer  
+1. Find the "credentials" file in your .aws folder (C:\users\<username>\.aws on Windows).
 1. Add a section like:
     ```
     [<projectname>-ebadmin-profile]
