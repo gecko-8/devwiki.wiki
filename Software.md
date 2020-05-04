@@ -2,6 +2,7 @@ Here you'll find tips on various software tools.
 
 # Dev Environments
 
+[Visual Studio](https://github.com/gecko-8/devwiki/wiki/Visual-Studio)  
 [Visual Studio Code](https://github.com/gecko-8/devwiki/wiki/Visual-Studio-Code)  
 
 # Utilities
