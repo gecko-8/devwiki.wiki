@@ -4,7 +4,7 @@
 
 # Guides
 
-[Setup EB SSH](https://github.com/gecko-8/devwiki/wiki/AWS-EB-SSH)
+[Setup EB SSH](https://github.com/gecko-8/devwiki/wiki/AWS-Setup-EB-SSH)
 
 # Credentials
 
