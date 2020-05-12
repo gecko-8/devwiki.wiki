@@ -8,3 +8,6 @@
 
 ## Remove Migration
 ```Remove-Migration -Context ApplicationDbContext -StartupProject <Project Name>.Api```
+
+## Update Database (apply current migrations)
+```Update-Database -Context ApplicationDbContext -StartupProject <Project Name>.Api```
