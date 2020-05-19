@@ -15,6 +15,9 @@
 ## Open Bash Shell in Running Container
 ```docker exec -it <container name> /bin/bash```
 
+## Open Ash Shell in Running Container (Alpine images)
+```docker exec -it <container name> /bin/ash```
+
 # Images
 
 ## List All Images
