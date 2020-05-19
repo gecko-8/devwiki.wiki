@@ -6,5 +6,8 @@
 ## Start Environment Detached
 ```docker-compose up -d```
 
+## Start Environment and Rebuild Docker Images
+```docker-compose up --build```
+
 ## Stop Environment
 ```docker-compose down```
