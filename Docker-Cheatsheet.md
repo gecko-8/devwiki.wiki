@@ -9,6 +9,12 @@
 ## View Container Logs
 ```docker container logs <container id>```
 
+## Execute Command in Running Container
+```docker exec -it <container name> <container>```
+
+## Open Bash Shell in Running Container
+```docker exec -it <container name> /bin/bash```
+
 # Images
 
 ## List All Images
