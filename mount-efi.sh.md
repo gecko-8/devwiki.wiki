@@ -1,0 +1,4 @@
+```
+mkdir /Volumes/efi
+mount -t msdos /dev/disk0s1 /Volumes/efi
+```
