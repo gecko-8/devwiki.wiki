@@ -5,6 +5,6 @@ Welcome to my personal dev wiki! This is where I keep track of various bits and 
 ## Categories
 
 [Hosting](https://github.com/gecko-8/devwiki/wiki/Hosting)  
-[Languages/Platforms](https://github.com/gecko-8/devwiki/wiki/Languages-Platforms) 
-[Operating Systems](https://github.com/gecko-8/devwiki/wiki/Operating-Systems) 
+[Languages/Platforms](https://github.com/gecko-8/devwiki/wiki/Languages-Platforms)  
+[Operating Systems](https://github.com/gecko-8/devwiki/wiki/Operating-Systems)  
 [Software](https://github.com/gecko-8/devwiki/wiki/Software)  
