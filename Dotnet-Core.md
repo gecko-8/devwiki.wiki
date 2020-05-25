@@ -1,3 +1,6 @@
+# General Guides
+[Loading Environment Variables From .env File](https://github.com/gecko-8/devwiki/wiki/Loading-Environment-Variables-From-.env-File)  
+
 # Frameworks
 
 [Entity Framework Core](https://github.com/gecko-8/devwiki/wiki/Entity-Framework-Core)  
