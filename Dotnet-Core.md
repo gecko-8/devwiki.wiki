@@ -9,3 +9,7 @@
 # Libraries
 
 [Hangfire](https://github.com/gecko-8/devwiki/wiki/Hangfire)
+
+# Troubleshooting
+
+[Unable to configure HTTPS endpoint error](https://github.com/gecko-8/devwiki/wiki/Unable-To-Configure-HTTPS-Endpoint-Error)  
