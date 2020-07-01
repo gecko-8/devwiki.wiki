@@ -1,0 +1,66 @@
+# Create an SSH Key
+
+1. Navigate to your .ssh folder, creating it if necessary. On Windows this should be under `C:\Users\Jason\.ssh`. On MacOS this will be a hidden folder at `~:/.ssh`.
+1. Execute the following command to create the key.
+    ```
+    ssh-keygen -t rsa -b 4096 -C "your_email@example.com"
+    ```
+1. When prompted, set a name however you like.
+1. When prompted, enter and confirm a passphrase for the key.
+
+# Edit .ssh\config File (if key name other than default)
+
+1. Enter the following into your `.ssh\config` file (following example is for Github)
+    ```
+    Host github.com
+            User git
+            Hostname github.com
+            PreferredAuthentications publickey
+            IdentityFile ~/.ssh/<your key name>
+    ```
+
+# Start the SSH Agent
+
+## Default ssh-agent Included With Windows 10
+
+1. Open the Windows menu and type "Services"
+1. Find the OpenSSH Authentication Agent entry
+1. Right-click it and choose Properties
+1. Set `Startup Type` to `Automatic`
+1. Click Okay
+
+# Register the Key
+
+1. Open your console
+1. Navigate to your .ssh folder
+1. Enter the following command:
+    ```
+    ssh-add <Your key name>
+    ```
+    For example, if your key name is git_rsa, execute (note no extension)
+    ```
+    ssh-add git_rsa
+    ```
+1. Enter the passphrase when prompted
+
+# Register the Key on Your GIT Provider
+
+## Github
+
+1. Open the Github console
+1. Open your account settings
+1. Click `SSH and GPG keys`
+1. Under `SSH keys` click New SSH Key
+1. Enter a name
+1. In the Key field, copy and paste the contents of your <Your key name>.pub file found in your .ssh folder.
+
+## Gitlab
+
+1. Open the Gitlab console
+1. Open your account settings
+1. Click `SSH Keys`
+1. In the Key field, copy and paste the contents of your <Your key name>.pub file found in your .ssh folder.
+1. Enter a Title in the title field.
+1. You can leave the Expires At field empty.
+1. Click Add Key
+
