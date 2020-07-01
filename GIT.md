@@ -5,4 +5,4 @@ The home for all things GIT
 [Cheatsheet](https://github.com/gecko-8/devwiki/wiki/GIT-Cheatsheet)
 
 # Guides
-[GIT SSH]((https://github.com/gecko-8/devwiki/wiki/GIT-SSH)  
+[GIT SSH](https://github.com/gecko-8/devwiki/wiki/GIT-SSH)  
