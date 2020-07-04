@@ -21,6 +21,21 @@
 
 # Set File Permission (Linux only)
 
+## Fix Permission Handling in WSL (Not needed for general Linux)
+
+1. Edit the ~/etc/wsl.conf
+1. Add the following
+    ```
+    [automount]
+    enabled = true
+    root = /
+    options = "metadata"
+    mountFsTab = true
+    ```
+1. Restart the instance
+
+## Set Permissions
+
 1. Execute the commands
     ```
     chmod 600 <your key name>
@@ -71,6 +86,7 @@ eval "$(ssh-agent -s)"
     export SSH_AUTH_SOCK=~/.ssh/ssh_auth_sock
     ssh-add -l > /dev/null || ssh-add <Your key name>
     ```
+1. Restart the instance
 
 # Register the Key on Your GIT Provider
 
