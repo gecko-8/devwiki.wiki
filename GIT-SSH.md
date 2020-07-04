@@ -1,6 +1,6 @@
 # Create an SSH Key
 
-1. Navigate to your .ssh folder, creating it if necessary. On Windows this should be under `C:\Users\Jason\.ssh`. On MacOS this will be a hidden folder at `~:/.ssh`.
+1. Navigate to your .ssh folder, creating it if necessary. On Windows this should be under `C:\Users\Jason\.ssh`. On MacOS and Linux this will be a hidden folder at `~:/.ssh`.
 1. Execute the following command to create the key.
     ```
     ssh-keygen -t rsa -b 4096 -C "your_email@example.com"
@@ -17,6 +17,14 @@
             Hostname github.com
             PreferredAuthentications publickey
             IdentityFile ~/.ssh/<your key name>
+    ```
+
+# Set File Permission (Linux only)
+
+1. Execute the commands
+    ```
+    chmod 600 <your key name>
+    chmod 600 config
     ```
 
 # Start the SSH Agent
@@ -50,6 +58,19 @@ eval "$(ssh-agent -s)"
     ssh-add git_rsa
     ```
 1. Enter the passphrase when prompted
+
+# Autostart Agent and Add Key on Login (Linux)
+
+1. Open your ~/.bashrc file.
+1. Add the following to the end of it
+    ```
+    if [ ! -S ~/.ssh/ssh_auth_sock ]; then
+      eval `ssh-agent`
+      ln -sf "$SSH_AUTH_SOCK" ~/.ssh/ssh_auth_sock
+    fi
+    export SSH_AUTH_SOCK=~/.ssh/ssh_auth_sock
+    ssh-add -l > /dev/null || ssh-add <Your key name>
+    ```
 
 # Register the Key on Your GIT Provider
 
