@@ -29,6 +29,14 @@
 1. Set `Startup Type` to `Automatic`
 1. Click Okay
 
+## Linux
+
+Should already be running. You can check with the following command
+
+```
+eval "$(ssh-agent -s)"
+```
+
 # Register the Key
 
 1. Open your console
