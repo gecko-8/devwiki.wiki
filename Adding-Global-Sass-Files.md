@@ -14,3 +14,5 @@
     };
     ```
 5. If you have it running, shutdown and restart the development server.
+
+**IMPORTANT**: this data will be imported to every component so only use this method for content that doesn't get rendered (e.g. variables, mixins, and functions)
