@@ -23,6 +23,12 @@
 ## List All Images
 ```docker image ls```
 
+## Build Image
+```docker build --tag <image name>:<tag (often latest)> .```
+
+## Build Image From Specific Dockerfile
+```docker build --file <Dockerfile> --tag <image name>:<tag (often latest)> .```
+
 # Volumes
 
 ## List All Images
