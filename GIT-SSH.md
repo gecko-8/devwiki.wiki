@@ -86,6 +86,15 @@ eval "$(ssh-agent -s)"
     export SSH_AUTH_SOCK=~/.ssh/ssh_auth_sock
     ssh-add -l > /dev/null || ssh-add <Your key name>
     ```
+    ```
+    # Load identities
+    ssh-add -l &>/dev/null
+    if [ "$?" == 1 ]; then
+        # The agent has no identities.
+        # Time to add one.
+        ssh-add ~/.ssh/gecko8
+    fi
+    ```
 1. Restart the instance
 
 # Register the Key on Your GIT Provider
