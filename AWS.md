@@ -2,6 +2,10 @@
 
 [Troubleshooting](https://github.com/gecko-8/devwiki/wiki/AWS-Troubleshooting)
 
+# Services
+
+[CodeCommit](https://github.com/gecko-8/devwiki/wiki/AWS-CodeCommit)  
+
 # Guides
 
 [Setup EB Admin Credentials](https://github.com/gecko-8/devwiki/wiki/AWS-SETUP-EB-ADMIN-CREDENTIALS)  
