@@ -1,4 +1,5 @@
 ## Guides
 
-[Setup](https://github.com/gecko-8/devwiki/wiki/AWS-CodeCommit-Setup)  
+[Setup](https://github.com/gecko-8/devwiki/wiki/AWS-CodeCommit-Setup)
+[Create IAM Group](https://github.com/gecko-8/devwiki/wiki/AWS-CodeCommit-SSH)  
 [Add SSH Access](https://github.com/gecko-8/devwiki/wiki/AWS-CodeCommit-SSH)  
