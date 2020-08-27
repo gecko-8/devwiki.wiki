@@ -29,6 +29,19 @@ We'll use the following AWS services:
 1. Click My Account.
 1. Under Account Settings you should see your Account Id. Record this for later.
 
+# Create an S3 Bucket
+
+1. Log into the AWS console with the root user or an admin user with ability to manage S3 services.
+1. Navigate to the S3 page.
+1. Click the + Create Bucket button.
+1. Under Bucket Name, enter a name. For example, <project name>-deploy-s3.
+1. Make sure Region is your desired region, otherwise you may have AWS set to the wrong region.
+1. Click Next.
+1. Click Next.
+1. 
+1. Click Next.
+1. Click Create Bucket.
+
 # Create the ECR
 
 1. Log into the AWS console with the root user or an admin user with ability to manage ECR services.
@@ -342,3 +355,12 @@ Skip this step for single container projects.
 1. Click the Release Change button at the top right.
 1. Click Release.
 1. The pipeline should now run all the way through.
+
+# Troubleshooting Tips
+
+* If a stage fails, a small Details link should appear in that task. Clicking that link will show the log for that task.
+* Sometimes the log doesn't show enough information. Switching the Details view to the Phase Details tab can sometimes show more information.
+
+## Build Task Stops at "Waiting for DOWNLOAD_SOURCE"
+
+This is likely caused by CodeBuild not having access to the S3 bucket containing the SourceArtifact. Check the S3 permissions from the Final Permissions section above.
