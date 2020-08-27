@@ -217,4 +217,32 @@ NOTE: If creating a multi-container pipeline, follow these steps for a single on
 
 Skip this step for single container projects.
 
-1. 
+1. Click Edit at the top right.
+1. Click Edit Stage in the Edit: Build section.
+1. Perform the following for each remaining project.
+    1. Click the + Add Action square.
+    1. Under Action Name, enter Build<Capitalized project identifier>.
+    1. Under Action Provider, choose AWS CodeBuild.
+    1. Under Input Artifacts, choose SourceArtifact.
+    1. Under Project Name, click Create Project. A popup will open the same as before.
+        1. Under Project Name, click Create Project. A popup will open.
+        1. Enter a Project Name (e.g. <project-name>-<project-identifier>-build).
+        1. Under Environment Image, ensure Managed Image is selected.
+        1. Under Operating System, choose Ubuntu.
+        1. Under Runtime, choose Standard.
+        1. Under Image, choose aws/codebuild/standard:4.0.
+        1. Under Privileged, ensure the checkbox is selected. This is **critical** or the Docker containers won't build.
+        1. Under Service Role, ensure New Service Role is selected.
+        1. Under Role Name, add a name (e.g. <project-name>-build for single container or <project-name>-<project-identifier>-build for multi-container).
+        1. Expand Additional Configuration
+        1. Leave all defaults until you reach Environment Variables.
+        1. Create a variable called AWS_DEFAULT_REGION and set it to your region (e.g. ca-central-1).
+        1. Create a variable called IMAGE_REPO_NAME and set it to the short name of your repository (e.g. the name of your project).
+        1. Create a variable called IMAGE_TAG and set it according to:
+            1. Single Container: latest
+            1. Multi Container: <project-identifier>
+        1. Create a variable called AWS_ACCOUNT_ID and set it to your account ID as recorded earlier.
+        1. Under Build Specifications, ensure Use a Buildspec File is selected.
+        1. Enter the name of your buildspec file. For single container projects this will just be buildspec.yml. For multi-container it will be buildspec.<project identifier>.yml.
+        1. Click Continue to CodePipeline. The popup will close and you'll be back at the Add Action wizard.
+    1. Click Done
