@@ -20,4 +20,9 @@ NOTE: These instructions will give a user full access to all CodeCommit reposito
 1. Click on the user.
 1. Select the Permissions tab.
 1. Click the Add Permissions button.
-
+1. Click on Attach Existing Policies Directly.
+1. In the Search box, enter CodeCommit.
+1. Add a check next to AWSCodeCommitFullAccess or AWSCodeCommitPowerUser.  
+    **NOTE:** AWSCodeCommitFullAccess allows user to do everything to do with CodeCommit including adding and deleting repositories. AWSCodeCommitPowerUser allows them to do everthing except adding and deleting repositories.
+1. Click Next: Review.
+1. Click Add Permissions.
