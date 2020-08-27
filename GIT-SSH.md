@@ -118,3 +118,13 @@ eval "$(ssh-agent -s)"
 1. You can leave the Expires At field empty.
 1. Click Add Key
 
+## AWS CodeCommit
+
+1. Sign-in to the AWS console with your user login (don't use the root account for this).
+1. Navigate to the IAM page.
+1. Click on Users in the left-hand menu.
+1. Click on your user entry.
+1. Select the Security Credentials tab.
+1. Under SSH Keys for AWS CodeCommit click Upload SSH Public Key.
+1. Copy and paste the contents of your <Your key name>.pub file found in your .ssh folder.
+1. Click the Upload SSH Public Key button.
