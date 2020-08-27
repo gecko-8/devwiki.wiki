@@ -22,6 +22,13 @@ We'll use the following AWS services:
 * Docker-based .NET Core project
 * AWS CodeCommit repository with your code project
 
+# Find Your Account ID
+
+1. Log into the AWS console.
+1. Click your profile dropdown in the top right.
+1. Click My Account.
+1. Under Account Settings you should see your Account Id. Record this for later.
+
 # Create the ECR
 
 1. Log into the AWS console with the root user or an admin user with ability to manage ECR services.
@@ -160,7 +167,7 @@ An important item note is the "links" section in the nginx entry. This tells EBS
 1. Navigate to the CodePipeline page.
 1. Click the Create Pipeline button.
 1. Enter a Pipeline Name (e.g. <project-name>-pipeline.
-1. Ensure New Service Role is selected under Service Role. Role name should auto populate.
+1. Ensure New Service Role is selected under Service Role. Role name should auto populate. 
 1. Expand Advanced Settings.
 1. Ensure "Default Location" and "Default AWS Managed Key" are selected.
 1. Click Next.
@@ -232,8 +239,8 @@ Skip this step for single container projects.
         1. Under Runtime, choose Standard.
         1. Under Image, choose aws/codebuild/standard:4.0.
         1. Under Privileged, ensure the checkbox is selected. This is **critical** or the Docker containers won't build.
-        1. Under Service Role, ensure New Service Role is selected.
-        1. Under Role Name, add a name (e.g. <project-name>-build for single container or <project-name>-<project-identifier>-build for multi-container).
+        1. Under Service Role, select Existing Service Role.
+        1. Under Role ARN, select the service role you created in the initial build project setup. Should be something like <project-name>-<project-identifier>-build.
         1. Expand Additional Configuration
         1. Leave all defaults until you reach Environment Variables.
         1. Create a variable called AWS_DEFAULT_REGION and set it to your region (e.g. ca-central-1).
@@ -246,3 +253,92 @@ Skip this step for single container projects.
         1. Enter the name of your buildspec file. For single container projects this will just be buildspec.yml. For multi-container it will be buildspec.<project identifier>.yml.
         1. Click Continue to CodePipeline. The popup will close and you'll be back at the Add Action wizard.
     1. Click Done
+
+# Final Permissions
+
+1. Log into the AWS console with the root user or an admin user with ability to manage IAM services.
+1. Navigate to the IAM page.
+1. Click Roles in the left nav.
+1. Search for codebuild.
+1. Click on the role for your build. Should be something like <project-name>-<project-identifier>-build.
+1. On the Permissions tab, click Attach Policies.
+
+## ECR Permissions
+
+1. Click Create Policy. This will open a new browser window.
+1. Click the JSON tab.
+1. Replace the existing content with (make sure to replace <region>, <account id>, and <repository name> with the correct values recorded earlier):
+```
+{
+    "Version": "2012-10-17",
+    "Statement": [
+        {
+            "Sid": "VisualEditor0",
+            "Effect": "Allow",
+            "Action": [
+                "ecr:CompleteLayerUpload",
+                "ecr:UploadLayerPart",
+                "ecr:InitiateLayerUpload",
+                "ecr:BatchCheckLayerAvailability",
+                "ecr:PutImage"
+            ],
+            "Resource": "arn:aws:ecr:<region>:<account id>:repository/<repository name>"
+        },
+        {
+            "Sid": "VisualEditor1",
+            "Effect": "Allow",
+            "Action": "ecr:GetAuthorizationToken",
+            "Resource": "*"
+        }
+    ]
+}
+```
+1. Click Review Policy.
+1. Enter a name. For example, <project name>-ecr.
+1. Click Create Policy.
+1. Close the Create Policy browser window.
+
+## S3 Permissions
+
+1. Click Create Policy.
+1. Click the JSON tab.
+1. Replace the existing content with (make sure to replace <project name> with the name of your S3 bucket recorded earlier):
+```
+{
+    "Version": "2012-10-17",
+    "Statement": [
+        {
+            "Sid": "VisualEditor0",
+            "Effect": "Allow",
+            "Action": [
+                "s3:GetObject",
+                "s3:GetBucketAcl",
+                "s3:GetBucketLocation",
+                "s3:GetObjectVersion"
+            ],
+            "Resource": [
+                "arn:aws:s3:::<project name>/*",
+                "arn:aws:s3:::<project name>"
+            ]
+        }
+    ]
+}
+```
+1. Click Review Policy.
+1. Enter a name. For example, <project name>-s3.
+1. Click Create Policy.
+1. Close the Create Policy browser window.
+
+## Add the New Policies
+
+1. In the original IAM browser window, click the Refresh button at the top right of the policy list.
+2. Find each of the new policies and add a check beside them.
+3. Click the Attach Policy button.
+
+# Test Your Pipeline
+
+1. Return to the CodePipelines page.
+1. Click on your new Pipeline.
+1. Click the Release Change button at the top right.
+1. Click Release.
+1. The pipeline should now run all the way through.
