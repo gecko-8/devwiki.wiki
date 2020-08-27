@@ -7,6 +7,7 @@
 # Services
 
 [CodeCommit](https://github.com/gecko-8/devwiki/wiki/AWS-CodeCommit)  
+[CodePipeline](https://github.com/gecko-8/devwiki/wiki/AWS-CodePipeline)  
 [IAM](https://github.com/gecko-8/devwiki/wiki/AWS-IAM)  
 
 # Guides
