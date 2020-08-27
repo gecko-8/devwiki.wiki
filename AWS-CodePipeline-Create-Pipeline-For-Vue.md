@@ -25,19 +25,6 @@ We'll use the following AWS services:
 1. Click My Account.
 1. Under Account Settings you should see your Account Id. Record this for later.
 
-# Create an S3 Bucket for Code Artifacts
-
-1. Log into the AWS console with the root user or an admin user with ability to manage S3 services.
-1. Navigate to the S3 page.
-1. Click the + Create Bucket button.
-1. Under Bucket Name, enter a name. For example, <project name>-deploy-s3.
-1. Make sure Region is your desired region, otherwise you may have AWS set to the wrong region.
-1. Click Next.
-1. Click Next.
-1. Uncheck Block All Public Access (we will change this back later).
-1. Click Next.
-1. Click Create Bucket.
-
 # Create an S3 Bucket for the Website
 
 Reference: [AWS Docs](https://docs.aws.amazon.com/AmazonS3/latest/dev/HostingWebsiteOnS3Setup.html)
@@ -89,9 +76,7 @@ Reference: [AWS Docs](https://docs.aws.amazon.com/AmazonS3/latest/dev/HostingWeb
 ```
 1. Click Save.
 
-# Add Project Files
-
-## buildspec File
+# Add buildspec.yml File
 
 1. Add a buildspec.yml file at the root of your project. It should look a lot like the following:
 
@@ -143,8 +128,6 @@ artifacts:
 
 ## Add Build Stage
 
-NOTE: If creating a multi-container pipeline, follow these steps for a single one of the projects and we'll add the others later.
-
 1. Under Build Provider, select AWS CodeBuild.
 1. Under Region, ensure it's set to the correct region. If not, you're probably trying to create your pipeline in the wrong region, start over with the correct region set.
 1. Under Project Name, click Create Project. A popup will open.
@@ -153,27 +136,17 @@ NOTE: If creating a multi-container pipeline, follow these steps for a single on
 1. Under Operating System, choose Ubuntu.
 1. Under Runtime, choose Standard.
 1. Under Image, choose aws/codebuild/standard:4.0.
-1. Under Privileged, ensure the checkbox is selected. This is **critical** or the Docker containers won't build.
 1. Under Service Role, ensure New Service Role is selected.
 1. Under Role Name, add a name (e.g. <project-name>-build for single container or <project-name>-<project-identifier>-build for multi-container).
-1. Expand Additional Configuration
-1. Leave all defaults until you reach Environment Variables.
-1. Create a variable called AWS_DEFAULT_REGION and set it to your region (e.g. ca-central-1).
-1. Create a variable called IMAGE_REPO_NAME and set it to the short name of your repository (e.g. the name of your project).
-1. Create a variable called IMAGE_TAG and set it according to:
-    1. Single Container: latest
-    1. Multi Container: <project-identifier>
-1. Create a variable called AWS_ACCOUNT_ID and set it to your account ID as recorded earlier.
 1. Under Build Specifications, ensure Use a Buildspec File is selected.
-1. Enter the name of your buildspec file. For single container projects this will just be buildspec.yml. For multi-container it will be buildspec.<project identifier>.yml.
+1. Under Buildspec Name, enter buildspec.yml
 1. Click Continue to CodePipeline. The popup will close and you'll be back at the Pipeline wizard.
 1. Click Next.
 
 ## Add Deploy Stage.
 
-1. Under Deploy Provider, choose AWS Elastic Beanstalk.
-1. Under Application Name, choose the EBS application you created earlier.
-1. Under Environment Name, choose the EBS environment you created earlier.
+1. Under Deploy Provider, choose AWS S3.
+1. Under Bucket, choose your website bucket.
 1. Click Next.
 1. Click Create Pipeline. You'll be taken to the pipeline overview.
 1. Click Stop Execution (we're not quite done setup so build will fail anyway). This will open a popup.
@@ -181,83 +154,14 @@ NOTE: If creating a multi-container pipeline, follow these steps for a single on
 1. Under Choose a Stop Mode for the Execution, choose Stop and Abandon.
 1. Click Stop. Popup will close and pipeline will stop.
 
-## Add Remaining Build Tasks for Multi Container Projects
-
-Skip this step for single container projects.
-
-1. Click Edit at the top right.
-1. Click Edit Stage in the Edit: Build section.
-1. Perform the following for each remaining project.
-    1. Click the + Add Action square.
-    1. Under Action Name, enter Build<Capitalized project identifier>.
-    1. Under Action Provider, choose AWS CodeBuild.
-    1. Under Input Artifacts, choose SourceArtifact.
-    1. Under Project Name, click Create Project. A popup will open the same as before.
-        1. Under Project Name, click Create Project. A popup will open.
-        1. Enter a Project Name (e.g. <project-name>-<project-identifier>-build).
-        1. Under Environment Image, ensure Managed Image is selected.
-        1. Under Operating System, choose Ubuntu.
-        1. Under Runtime, choose Standard.
-        1. Under Image, choose aws/codebuild/standard:4.0.
-        1. Under Privileged, ensure the checkbox is selected. This is **critical** or the Docker containers won't build.
-        1. Under Service Role, select Existing Service Role.
-        1. Under Role ARN, select the service role you created in the initial build project setup. Should be something like <project-name>-<project-identifier>-build.
-        1. Expand Additional Configuration
-        1. Leave all defaults until you reach Environment Variables.
-        1. Create a variable called AWS_DEFAULT_REGION and set it to your region (e.g. ca-central-1).
-        1. Create a variable called IMAGE_REPO_NAME and set it to the short name of your repository (e.g. the name of your project).
-        1. Create a variable called IMAGE_TAG and set it according to:
-            1. Single Container: latest
-            1. Multi Container: <project-identifier>
-        1. Create a variable called AWS_ACCOUNT_ID and set it to your account ID as recorded earlier.
-        1. Under Build Specifications, ensure Use a Buildspec File is selected.
-        1. Enter the name of your buildspec file. For single container projects this will just be buildspec.yml. For multi-container it will be buildspec.<project identifier>.yml.
-        1. Click Continue to CodePipeline. The popup will close and you'll be back at the Add Action wizard.
-    1. Click Done
-
 # Final Permissions
 
 1. Log into the AWS console with the root user or an admin user with ability to manage IAM services.
 1. Navigate to the IAM page.
 1. Click Roles in the left nav.
 1. Search for codebuild.
-1. Click on the role for your build. Should be something like <project-name>-<project-identifier>-build.
+1. Click on the role for your build. Should be something like <project-name>-build.
 1. On the Permissions tab, click Attach Policies.
-
-## ECR Permissions
-
-1. Click Create Policy. This will open a new browser window.
-1. Click the JSON tab.
-1. Replace the existing content with (make sure to replace <region>, <account id>, and <repository name> with the correct values recorded earlier):
-```
-{
-    "Version": "2012-10-17",
-    "Statement": [
-        {
-            "Sid": "VisualEditor0",
-            "Effect": "Allow",
-            "Action": [
-                "ecr:CompleteLayerUpload",
-                "ecr:UploadLayerPart",
-                "ecr:InitiateLayerUpload",
-                "ecr:BatchCheckLayerAvailability",
-                "ecr:PutImage"
-            ],
-            "Resource": "arn:aws:ecr:<region>:<account id>:repository/<repository name>"
-        },
-        {
-            "Sid": "VisualEditor1",
-            "Effect": "Allow",
-            "Action": "ecr:GetAuthorizationToken",
-            "Resource": "*"
-        }
-    ]
-}
-```
-1. Click Review Policy.
-1. Enter a name. For example, <project name>-ecr.
-1. Click Create Policy.
-1. Close the Create Policy browser window.
 
 ## S3 Permissions
 
@@ -290,13 +194,11 @@ Skip this step for single container projects.
 1. Click Create Policy.
 1. Close the Create Policy browser window.
 
-## Add the New Policies
+## Add the New Policy
 
 1. In the original IAM browser window, click the Refresh button at the top right of the policy list.
-1. Find each of the new policies and add a check beside them.
+1. Find the new policy and add a check beside it.
 1. Click the Attach Policy button.
-1. Return to the S3 page.
-1. Find your S3 bucket, edit it's permissions and re-select Block All Public Access.
 
 # Test Your Pipeline
 
