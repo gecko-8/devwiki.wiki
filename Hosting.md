@@ -1,4 +1,4 @@
-[Up](https://github.com/gecko-8/devwiki/wiki/Home)
+[Up](https://github.com/gecko-8/devwiki/wiki)
 
 # Services
 
