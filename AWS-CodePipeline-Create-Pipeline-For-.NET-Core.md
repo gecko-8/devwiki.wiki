@@ -38,7 +38,7 @@ We'll use the following AWS services:
 1. Make sure Region is your desired region, otherwise you may have AWS set to the wrong region.
 1. Click Next.
 1. Click Next.
-1. 
+1. Uncheck Block All Public Access (we will change this back later).
 1. Click Next.
 1. Click Create Bucket.
 
@@ -345,8 +345,10 @@ Skip this step for single container projects.
 ## Add the New Policies
 
 1. In the original IAM browser window, click the Refresh button at the top right of the policy list.
-2. Find each of the new policies and add a check beside them.
-3. Click the Attach Policy button.
+1. Find each of the new policies and add a check beside them.
+1. Click the Attach Policy button.
+1. Return to the S3 page.
+1. Find your S3 bucket, edit it's permissions and re-select Block All Public Access.
 
 # Test Your Pipeline
 
