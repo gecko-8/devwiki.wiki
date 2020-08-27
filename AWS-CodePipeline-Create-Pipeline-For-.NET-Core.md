@@ -74,3 +74,71 @@ artifacts:
 * The "post_build" phase pushes the Docker image to ECR.
 * The "artifacts" section is very important as EBS will need the Dockerrun.aws.json file to actually deploy your Docker images. We'll create this file next.
 
+### Multi Container Project
+
+1. Perform the above Single Container Project steps for each of your containers. Name the files `buildspec.<project identifier>.yml`, where <project identifier> can be anything (e.g. admin, api, or nginx). The location of your Dockerfiles will also need to be adjusted to point to the correct files.
+
+## Dockerrun.aws.json File
+
+### Single Container Project
+
+Add a Dockerrun.aws.json file to the root of your project. Here's an example:
+
+```
+{
+  "AWSEBDockerrunVersion": "2",
+  "Image": {
+    "Name": "<ECR URI recorded earlier>:latest",
+    "Update": "true"
+  },
+  "Ports": [
+    {
+      "ContainerPort": "80",
+      "HostPort": "80"
+    }
+  ]
+}
+```
+
+### Multi Container Project
+
+Add a Dockerrun.aws.json file to the root of your project. Here's an example that has 3 containers (admin, api, nginx):
+
+```
+{
+  "AWSEBDockerrunVersion": "2",
+  "containerDefinitions": [
+    {
+      "name": "webapi",
+      "image": "<ECR URI recorded earlier>:api",
+      "hostname": "webapi",
+      "essential": true,
+      "memory": 876
+    },
+    {
+      "name": "admin",
+      "image": "<ECR URI recorded earlier>:admin",
+      "hostname": "admin",
+      "essential": true,
+      "memory": 674
+    },
+    {
+      "name": "nginx",
+      "image": "<ECR URI recorded earlier>:nginx",
+      "hostname": "nginx",
+      "essential": true,
+      "portMappings": [
+        {
+          "hostPort": 80,
+          "containerPort": 80
+        }
+      ],
+      "links": [ "admin", "webapi" ],
+      "memory": 250
+    }
+  ]
+}
+```
+
+An important note is the "links" section in the nginx entry. This tells EBS that the nginx container can access the admin and webapi containers which is necessary for routing.
+
