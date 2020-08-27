@@ -1,3 +1,5 @@
+[Up](https://github.com/gecko-8/devwiki/wiki/PostgreSQL)
+
 # Enable The Extensions
 
 1. Execute the following commands one at a time
