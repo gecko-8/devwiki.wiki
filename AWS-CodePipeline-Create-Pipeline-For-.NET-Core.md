@@ -199,6 +199,22 @@ NOTE: If creating a multi-container pipeline, follow these steps for a single on
 1. Under Build Specifications, ensure Use a Buildspec File is selected.
 1. Enter the name of your buildspec file. For single container projects this will just be buildspec.yml. For multi-container it will be buildspec.<project identifier>.yml.
 1. Click Continue to CodePipeline. The popup will close and you'll be back at the Pipeline wizard.
+1. Click Next.
 
+## Add Deploy Stage.
 
+1. Under Deploy Provider, choose AWS Elastic Beanstalk.
+1. Under Application Name, choose the EBS application you created earlier.
+1. Under Environment Name, choose the EBS environment you created earlier.
+1. Click Next.
+1. Click Create Pipeline. You'll be taken to the pipeline overview.
+1. Click Stop Execution (we're not quite done setup so build will fail anyway). This will open a popup.
+1. Under Select Execution choose the execution that's running (should only be one option).
+1. Under Choose a Stop Mode for the Execution, choose Stop and Abandon.
+1. Click Stop. Popup will close and pipeline will stop.
 
+## Add Remaining Build Tasks for Multi Container Projects
+
+Skip this step for single container projects.
+
+1. 
