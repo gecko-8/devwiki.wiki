@@ -1,3 +1,5 @@
+[Up](https://github.com/gecko-8/devwiki/wiki/Hosting)
+
 # General
 
 [Troubleshooting](https://github.com/gecko-8/devwiki/wiki/AWS-Troubleshooting)
