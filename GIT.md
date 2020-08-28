@@ -7,4 +7,4 @@ The home for all things GIT
 # Guides
 [GIT SSH](https://github.com/gecko-8/devwiki/wiki/GIT-SSH)  
 [GIT .gitignore Cleanup](https://github.com/gecko-8/devwiki/wiki/GIT-.gitignore-cleanup)  
-[GIT Multiple Remotes](https://github.com/gecko-8/devwiki/wiki/GIT-multiple-remotes)  
+[GIT Multiple Remotes](https://github.com/gecko-8/devwiki/wiki/GIT-Multiple-Remotes)  
