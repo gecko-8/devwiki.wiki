@@ -1,0 +1,3 @@
+# Scripts
+
+[Row Count for All Tables](https://github.com/gecko-8/devwiki/wiki/SQL-Row-Count-For-All-Tables)  
