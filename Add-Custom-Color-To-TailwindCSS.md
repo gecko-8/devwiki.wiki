@@ -1,3 +1,5 @@
+[Up](https://github.com/gecko-8/devwiki/wiki/TailwindCSS)  
+
 1. If you haven't created a tailwind.config.css file, do so with the following command:
     ```
     npm tailwind init
