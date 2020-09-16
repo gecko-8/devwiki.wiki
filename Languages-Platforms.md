@@ -7,4 +7,3 @@
 
 # Styling
 [CSS](https://github.com/gecko-8/devwiki/wiki/CSS)  
-[SASS](https://github.com/gecko-8/devwiki/wiki/SASS)  
