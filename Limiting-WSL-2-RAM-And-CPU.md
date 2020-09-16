@@ -10,3 +10,6 @@
     Restart-Service LxssManager
     ```
     NOTE: If running Docker, you will likely get an error asking to restart Docker. 
+
+## Sources
+[https://medium.com/@lewwybogus/how-to-stop-wsl2-from-hogging-all-your-ram-with-docker-d7846b9c5b37](https://medium.com/@lewwybogus/how-to-stop-wsl2-from-hogging-all-your-ram-with-docker-d7846b9c5b37)
