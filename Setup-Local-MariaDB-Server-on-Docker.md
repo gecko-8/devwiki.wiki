@@ -1,3 +1,5 @@
+[Up](https://github.com/gecko-8/devwiki/wiki/MariaDB-on-Docker)
+
 # Setup
 1. Download and install Docker for Mac
 1. Pull down the latest image for MariaDB (optional, will be pulled by next command if you don’t have it)
