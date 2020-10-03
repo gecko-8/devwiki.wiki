@@ -103,6 +103,7 @@ eval "$(ssh-agent -s)"
         start_agent;
     fi
     ```
+    Source: [https://stackoverflow.com/questions/18880024/start-ssh-agent-on-login](https://stackoverflow.com/questions/18880024/start-ssh-agent-on-login)
 1. Restart the instance
 
 # Register the Key on Your GIT Provider
