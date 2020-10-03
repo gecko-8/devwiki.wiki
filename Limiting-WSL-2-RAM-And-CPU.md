@@ -3,7 +3,7 @@
     ```
     [wsl2]
     memory=4GB # Limits VM memory in WSL 2 to 4 GB
-    processors=5 # Makes the WSL 2 VM use two virtual processors
+    processors=2 # Makes the WSL 2 VM use two virtual processors
     ```
 1. Restart WSL from an admin PowerShell with the command:
     ```
