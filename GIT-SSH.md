@@ -77,22 +77,30 @@ eval "$(ssh-agent -s)"
 # Autostart Agent and Add Key on Login (Linux)
 
 1. Open your ~/.bashrc file.
-1. Add the following to the end of it
-    ```
-    if [ ! -S ~/.ssh/ssh_auth_sock ]; then
-      eval `ssh-agent`
-      ln -sf "$SSH_AUTH_SOCK" ~/.ssh/ssh_auth_sock
-    fi
-    export SSH_AUTH_SOCK=~/.ssh/ssh_auth_sock
-    ssh-add -l > /dev/null || ssh-add <Your key name>
-    ```
+1. Add the following to the end of it (be sure to replace <your SSH key name> with your key name).
     ```
     # Load identities
-    ssh-add -l &>/dev/null
-    if [ "$?" == 1 ]; then
-        # The agent has no identities.
-        # Time to add one.
-        ssh-add ~/.ssh/gecko8
+    SSH_ENV="$HOME/.ssh/agent-environment"
+
+    function start_agent {
+        echo "Initialising new SSH agent..."
+        /usr/bin/ssh-agent | sed 's/^echo/#echo/' > "${SSH_ENV}"
+        echo succeeded
+        chmod 600 "${SSH_ENV}"
+        . "${SSH_ENV}" > /dev/null
+        /usr/bin/ssh-add ~/.ssh/<your SSH key name>;
+    }
+
+    # Source SSH settings, if applicable
+
+    if [ -f "${SSH_ENV}" ]; then
+        . "${SSH_ENV}" > /dev/null
+        #ps ${SSH_AGENT_PID} doesn't work under cywgin
+        ps -ef | grep ${SSH_AGENT_PID} | grep ssh-agent$ > /dev/null || {
+            start_agent;
+        }
+    else
+        start_agent;
     fi
     ```
 1. Restart the instance
