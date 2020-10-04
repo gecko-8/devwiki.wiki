@@ -1,3 +1,5 @@
+[Up](https://github.com/gecko-8/devwiki/wiki/WSL-2)  
+
 1. At the root of your C: drive (or whatever drive Windows boots from) add a .wslconfig file.
 1. Edit the file to contain the following (setting whatever RAM and CPU limits you want):
     ```
