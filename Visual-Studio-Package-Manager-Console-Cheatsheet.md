@@ -1,3 +1,17 @@
+# Packages
+
+## Install Package With Only One Project
+```Install-Package <Package Name>```
+
+## Install Package To Specific Project
+```Install-Package <Package Name> -ProjectName <ProjectName>```
+
+## Uninstall Package With Only One Project
+```Uninstall-Package <Package Name>```
+
+## Uninstall Package From Specific Project
+```Uninstall-Package <Package Name> -ProjectName <ProjectName>```
+
 # Entity Framework
 
 ## Add Migration
