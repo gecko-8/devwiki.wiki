@@ -1,3 +1,5 @@
+[Up](https://github.com/gecko-8/devwiki/wiki/WSL-2)  
+
 These steps will show you how to set your WSL 2 start location to the home directory (~) but can be adjusted for any location.
 
 1. Open your WSL 2 shell.
