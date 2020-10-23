@@ -147,6 +147,7 @@ artifacts:
 
 1. Under Deploy Provider, choose AWS S3.
 1. Under Bucket, choose your website bucket.
+1. Add a check next to "Extract file before deploy".
 1. Click Next.
 1. Click Create Pipeline. You'll be taken to the pipeline overview.
 1. Click Stop Execution (we're not quite done setup so build will fail anyway). This will open a popup.
