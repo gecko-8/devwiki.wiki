@@ -112,7 +112,7 @@ artifacts:
 1. Log into the AWS console with the root user or an admin user with ability to manage CodePipeline services.
 1. Navigate to the CodePipeline page.
 1. Click the Create Pipeline button.
-1. Enter a Pipeline Name (e.g. <project-name>-pipeline.
+1. Enter a Pipeline Name (e.g. ```<project-name>-pipeline```.
 1. Ensure New Service Role is selected under Service Role. Role name should auto populate. 
 1. Expand Advanced Settings.
 1. Ensure "Default Location" and "Default AWS Managed Key" are selected.
@@ -131,13 +131,13 @@ artifacts:
 1. Under Build Provider, select AWS CodeBuild.
 1. Under Region, ensure it's set to the correct region. If not, you're probably trying to create your pipeline in the wrong region, start over with the correct region set.
 1. Under Project Name, click Create Project. A popup will open.
-1. Enter a Project Name (e.g. <project-name>-build for single container or <project-name>-<project-identifier>-build for multi-container).
+1. Enter a Project Name (e.g. ```<project-name>-build``` for single container or ```<project-name>-<project-identifier>-build``` for multi-container).
 1. Under Environment Image, ensure Managed Image is selected.
 1. Under Operating System, choose Ubuntu.
 1. Under Runtime, choose Standard.
 1. Under Image, choose aws/codebuild/standard:4.0.
 1. Under Service Role, ensure New Service Role is selected.
-1. Under Role Name, add a name (e.g. <project-name>-build for single container or <project-name>-<project-identifier>-build for multi-container).
+1. Under Role Name, add a name (e.g. ```<project-name>-build``` for single container or ```<project-name>-<project-identifier>-build``` for multi-container).
 1. Under Build Specifications, ensure Use a Buildspec File is selected.
 1. Under Buildspec Name, enter buildspec.yml
 1. Click Continue to CodePipeline. The popup will close and you'll be back at the Pipeline wizard.
@@ -190,7 +190,7 @@ artifacts:
 }
 ```
 1. Click Review Policy.
-1. Enter a name. For example, <project name>-s3.
+1. Enter a name. For example, ```<project name>-s3```.
 1. Click Create Policy.
 1. Close the Create Policy browser window.
 
