@@ -32,7 +32,7 @@ Reference: [AWS Docs](https://docs.aws.amazon.com/AmazonS3/latest/dev/HostingWeb
 1. Log into the AWS console with the root user or an admin user with ability to manage S3 services.
 1. Navigate to the S3 page.
 1. Click the + Create Bucket button.
-1. Under Bucket Name, enter a name. For example, <project name>.
+1. Under Bucket Name, enter a name. For example, ```<project name>-<staging/production>```.
 1. Make sure Region is your desired region, otherwise you may have AWS set to the wrong region.
 1. Click Next.
 1. Click Next.
