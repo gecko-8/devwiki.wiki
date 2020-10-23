@@ -30,6 +30,12 @@
 
 ```git checkout -b <branch name>```
 
+## Delete Branch
+```
+git branch -d <branch name>
+git push origin --delete <branch name>
+```
+
 # Stashes
 
 ## Create Stash With All Untracked Files
