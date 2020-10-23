@@ -200,6 +200,8 @@ artifacts:
 1. In the original IAM browser window, click the Refresh button at the top right of the policy list.
 1. Find the new policy and add a check beside it.
 1. Click the Attach Policy button.
+1. Select your build role.
+1. Click Attach Policy.
 
 # Test Your Pipeline
 
