@@ -49,7 +49,7 @@ git remote set-url --push --add origin <initial remote url>
 
 **IMPORTANT:** The --push option tells GIT to only push to this remote. If you leave it off, all commands will be executed on all urls (e.g. pull commands would pull from both remote repositories).
 
-**NOTE:** The second command is necessary as the first will override the push origin of the original.
+**NOTE:** The second command is necessary as the first will override the push url of the original.
 
 PROS:
 * GIT command execution is the same as always.
