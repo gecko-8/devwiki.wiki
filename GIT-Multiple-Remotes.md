@@ -41,12 +41,15 @@ CONS:
 
 This method adds multiple destination urls to a single GIT remote definition so any GIT command (e.g. push) only needs to be executed once.
 
-1. Execute the following command to add a new url to the origin remote (assuming your existing remote is called "origin").
+1. Execute the following commands to add a new url to the origin remote (assuming your existing remote is called "origin").
 ```
 git remote set-url --push --add origin <secondary service url>
+git remote set-url --push --add origin <initial remote url>
 ```
 
 **IMPORTANT:** The --push option tells GIT to only push to this remote. If you leave it off, all commands will be executed on all urls (e.g. pull commands would pull from both remote repositories).
+
+**NOTE:** The second command is necessary as the first will override the push origin of the original.
 
 PROS:
 * GIT command execution is the same as always.
