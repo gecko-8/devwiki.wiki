@@ -10,6 +10,7 @@
 [CodeCommit](https://github.com/gecko-8/devwiki/wiki/AWS-CodeCommit)  
 [CodePipeline](https://github.com/gecko-8/devwiki/wiki/AWS-CodePipeline)  
 [IAM](https://github.com/gecko-8/devwiki/wiki/AWS-IAM)  
+[S3](https://github.com/gecko-8/devwiki/wiki/AWS-S3)  
 
 # Guides
 
