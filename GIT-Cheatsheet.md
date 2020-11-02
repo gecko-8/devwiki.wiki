@@ -40,3 +40,9 @@ git push origin --delete <branch name>
 
 ## Create Stash With All Untracked Files
 ```git stash --include-untracked```
+
+## List Stashes
+```git stash show```
+
+## Apply Stash
+```git stash apply```
