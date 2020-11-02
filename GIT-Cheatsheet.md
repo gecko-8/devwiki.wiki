@@ -46,3 +46,6 @@ git push origin --delete <branch name>
 
 ## Apply Stash
 ```git stash apply```
+
+## Remove Stash
+```git stash drop```
