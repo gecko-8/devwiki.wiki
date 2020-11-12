@@ -36,6 +36,11 @@ git branch -d <branch name>
 git push origin --delete <branch name>
 ```
 
+## Merge Branch
+**Note:** Make sure you have the destination branch checked out first.
+
+```git merge <source branch name>```
+
 # Stashes
 
 ## Create Stash With All Untracked Files
