@@ -25,6 +25,10 @@
 ## Checkout Branch
 ```git checkout <branch name>```
 
+## Checkout Remote Branch
+```git checkout --track origin/<branch name>```
+**Note:** This assumes your remote is called origin.
+
 ## Checkout and Create Branch
 **Note:** This basically combines the Create New Branch and Checkout Branch commands.
 
