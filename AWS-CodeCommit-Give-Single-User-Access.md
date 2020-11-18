@@ -12,3 +12,6 @@ NOTE: These instructions will give a user full access to all CodeCommit reposito
     NOTE: AWSCodeCommitFullAccess allows user to do everything to do with CodeCommit including adding and deleting repositories. AWSCodeCommitPowerUser allows them to do everthing except adding and deleting repositories.
 1. Click Next: Review.
 1. Click Add Permissions.
+1. Select the Security Credentials tab.
+1. Under HTTPS Git Credentials for AWS CodeCommit, click the Generate Credentials button.
+1. Record the generated credentials as these are what will be used to access CodeCommit through GIT (not the user login).
