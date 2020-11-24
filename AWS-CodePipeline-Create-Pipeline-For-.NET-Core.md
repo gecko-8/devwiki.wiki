@@ -33,7 +33,7 @@ We'll use the following AWS services:
 1. Log into the AWS console with the root user or an admin user with ability to manage S3 services.
 1. Navigate to the S3 page.
 1. Click the + Create Bucket button.
-1. Under Bucket Name, enter a name. For example, <project name>-deploy-s3.
+1. Under Bucket Name, enter a name. For example, \<project name>-deploy-s3.
 1. Make sure Region is your desired region, otherwise you may have AWS set to the wrong region.
 1. Under Bucket settings for Block Public Access, uncheck Block All Public Access (we will change this back later).
 1. Click Create Bucket.
@@ -92,7 +92,7 @@ artifacts:
 
 ### Multi Container Project
 
-1. Perform the above Single Container Project steps for each of your containers. Name the files `buildspec.<project identifier>.yml`, where <project identifier> can be anything (e.g. admin, api, or nginx). The location of your Dockerfiles will also need to be adjusted to point to the correct files.
+1. Perform the above Single Container Project steps for each of your containers. Name the files `buildspec.<project identifier>.yml`, where \<project identifier> can be anything (e.g. admin, api, or nginx). The location of your Dockerfiles will also need to be adjusted to point to the correct files.
 
 ## Dockerrun.aws.json File
 
@@ -175,7 +175,7 @@ An important item note is the "links" section in the nginx entry. This tells EBS
 1. Log into the AWS console with the root user or an admin user with ability to manage CodePipeline services.
 1. Navigate to the CodePipeline page.
 1. Click the Create Pipeline button.
-1. Enter a Pipeline Name (e.g. <project-name>-pipeline.
+1. Enter a Pipeline Name (e.g. \<project-name>-pipeline.
 1. Ensure New Service Role is selected under Service Role. Role name should auto populate. 
 1. Expand Advanced Settings.
 1. Ensure "Default Location" and "Default AWS Managed Key" are selected.
@@ -196,24 +196,24 @@ NOTE: If creating a multi-container pipeline, follow these steps for a single on
 1. Under Build Provider, select AWS CodeBuild.
 1. Under Region, ensure it's set to the correct region. If not, you're probably trying to create your pipeline in the wrong region, start over with the correct region set.
 1. Under Project Name, click Create Project. A popup will open.
-1. Enter a Project Name (e.g. <project-name>-build for single container or <project-name>-<project-identifier>-build for multi-container).
+1. Enter a Project Name (e.g. \<project-name>-build for single container or \<project-name>-\<project-identifier>-build for multi-container).
 1. Under Environment Image, ensure Managed Image is selected.
 1. Under Operating System, choose Ubuntu.
 1. Under Runtime, choose Standard.
 1. Under Image, choose aws/codebuild/standard:4.0.
 1. Under Privileged, ensure the checkbox is selected. This is **critical** or the Docker containers won't build.
 1. Under Service Role, ensure New Service Role is selected.
-1. Under Role Name, add a name (e.g. <project-name>-build for single container or <project-name>-<project-identifier>-build for multi-container).
+1. Under Role Name, add a name (e.g. \<project-name>-build for single container or \<project-name>-\<project-identifier>-build for multi-container).
 1. Expand Additional Configuration
 1. Leave all defaults until you reach Environment Variables.
 1. Create a variable called AWS_DEFAULT_REGION and set it to your region (e.g. ca-central-1).
 1. Create a variable called IMAGE_REPO_NAME and set it to the short name of your repository (e.g. the name of your project).
 1. Create a variable called IMAGE_TAG and set it according to:
     1. Single Container: latest
-    1. Multi Container: <project-identifier>
+    1. Multi Container: \<project-identifier>
 1. Create a variable called AWS_ACCOUNT_ID and set it to your account ID as recorded earlier.
 1. Under Build Specifications, ensure Use a Buildspec File is selected.
-1. Enter the name of your buildspec file. For single container projects this will just be buildspec.yml. For multi-container it will be buildspec.<project identifier>.yml.
+1. Enter the name of your buildspec file. For single container projects this will just be buildspec.yml. For multi-container it will be buildspec.\<project identifier>.yml.
 1. Click Continue to CodePipeline. The popup will close and you'll be back at the Pipeline wizard.
 1. Click Next.
 
@@ -237,29 +237,29 @@ Skip this step for single container projects.
 1. Click Edit Stage in the Edit: Build section.
 1. Perform the following for each remaining project.
     1. Click the + Add Action square.
-    1. Under Action Name, enter Build<Capitalized project identifier>.
+    1. Under Action Name, enter Build\<Capitalized project identifier>.
     1. Under Action Provider, choose AWS CodeBuild.
     1. Under Input Artifacts, choose SourceArtifact.
     1. Under Project Name, click Create Project. A popup will open the same as before.
         1. Under Project Name, click Create Project. A popup will open.
-        1. Enter a Project Name (e.g. <project-name>-<project-identifier>-build).
+        1. Enter a Project Name (e.g. \<project-name>-\<project-identifier>-build).
         1. Under Environment Image, ensure Managed Image is selected.
         1. Under Operating System, choose Ubuntu.
         1. Under Runtime, choose Standard.
         1. Under Image, choose aws/codebuild/standard:4.0.
         1. Under Privileged, ensure the checkbox is selected. This is **critical** or the Docker containers won't build.
         1. Under Service Role, select Existing Service Role.
-        1. Under Role ARN, select the service role you created in the initial build project setup. Should be something like <project-name>-<project-identifier>-build.
+        1. Under Role ARN, select the service role you created in the initial build project setup. Should be something like \<project-name>-\<project-identifier>-build.
         1. Expand Additional Configuration
         1. Leave all defaults until you reach Environment Variables.
         1. Create a variable called AWS_DEFAULT_REGION and set it to your region (e.g. ca-central-1).
         1. Create a variable called IMAGE_REPO_NAME and set it to the short name of your repository (e.g. the name of your project).
         1. Create a variable called IMAGE_TAG and set it according to:
             1. Single Container: latest
-            1. Multi Container: <project-identifier>
+            1. Multi Container: \<project-identifier>
         1. Create a variable called AWS_ACCOUNT_ID and set it to your account ID as recorded earlier.
         1. Under Build Specifications, ensure Use a Buildspec File is selected.
-        1. Enter the name of your buildspec file. For single container projects this will just be buildspec.yml. For multi-container it will be buildspec.<project identifier>.yml.
+        1. Enter the name of your buildspec file. For single container projects this will just be buildspec.yml. For multi-container it will be buildspec.\<project identifier>.yml.
         1. Click Continue to CodePipeline. The popup will close and you'll be back at the Add Action wizard.
     1. Click Done
 
@@ -269,14 +269,14 @@ Skip this step for single container projects.
 1. Navigate to the IAM page.
 1. Click Roles in the left nav.
 1. Search for codebuild.
-1. Click on the role for your build. Should be something like <project-name>-<project-identifier>-build.
+1. Click on the role for your build. Should be something like \<project-name>-\<project-identifier>-build.
 1. On the Permissions tab, click Attach Policies.
 
 ## ECR Permissions
 
 1. Click Create Policy. This will open a new browser window.
 1. Click the JSON tab.
-1. Replace the existing content with (make sure to replace <region>, <account id>, and <repository name> with the correct values recorded earlier):
+1. Replace the existing content with (make sure to replace \<region>, \<account id>, and \<repository name> with the correct values recorded earlier):
 ```
 {
     "Version": "2012-10-17",
@@ -303,7 +303,7 @@ Skip this step for single container projects.
 }
 ```
 1. Click Review Policy.
-1. Enter a name. For example, <project name>-ecr.
+1. Enter a name. For example, \<project name>-ecr.
 1. Click Create Policy.
 1. Close the Create Policy browser window.
 
@@ -311,7 +311,7 @@ Skip this step for single container projects.
 
 1. Click Create Policy.
 1. Click the JSON tab.
-1. Replace the existing content with (make sure to replace <project name> with the name of your S3 bucket recorded earlier):
+1. Replace the existing content with (make sure to replace \<project name> with the name of your S3 bucket recorded earlier):
 ```
 {
     "Version": "2012-10-17",
@@ -334,7 +334,7 @@ Skip this step for single container projects.
 }
 ```
 1. Click Review Policy.
-1. Enter a name. For example, <project name>-s3.
+1. Enter a name. For example, \<project name>-s3.
 1. Click Create Policy.
 1. Close the Create Policy browser window.
 
