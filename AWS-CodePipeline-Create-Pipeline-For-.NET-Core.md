@@ -26,8 +26,7 @@ We'll use the following AWS services:
 
 1. Log into the AWS console.
 1. Click your profile dropdown in the top right.
-1. Click My Account.
-1. Under Account Settings you should see your Account Id. Record this for later.
+1. Next to Account you should see your Account Id. Record this for later.
 
 # Create an S3 Bucket
 
