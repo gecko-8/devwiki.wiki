@@ -36,10 +36,7 @@ We'll use the following AWS services:
 1. Click the + Create Bucket button.
 1. Under Bucket Name, enter a name. For example, <project name>-deploy-s3.
 1. Make sure Region is your desired region, otherwise you may have AWS set to the wrong region.
-1. Click Next.
-1. Click Next.
-1. Uncheck Block All Public Access (we will change this back later).
-1. Click Next.
+1. Under Bucket settings for Block Public Access, uncheck Block All Public Access (we will change this back later).
 1. Click Create Bucket.
 
 # Create the ECR
