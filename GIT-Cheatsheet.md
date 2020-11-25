@@ -19,6 +19,9 @@
 ## List Branches
 ```git branch```
 
+## List All Branches Including Remote
+```git branch -a```
+
 ## Create New Branch
 ```git branch <branch name>```
 
