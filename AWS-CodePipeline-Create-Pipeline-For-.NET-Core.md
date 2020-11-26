@@ -102,7 +102,7 @@ Add a Dockerrun.aws.json file to the root of your project. Here's an example:
 
 ```
 {
-  "AWSEBDockerrunVersion": "2",
+  "AWSEBDockerrunVersion": "1",
   "Image": {
     "Name": "<ECR URI recorded earlier>:latest",
     "Update": "true"
