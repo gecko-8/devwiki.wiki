@@ -343,7 +343,7 @@ Skip this step for single container projects.
 1. In the original IAM browser window, click the Refresh button at the top right of the policy list.
 1. Find each of the new policies and add a check beside them.
 1. Click the Attach Policy button.
-1. Return to the S3 page.
+1. IMPORTANT: Return to the S3 page.
 1. Find your S3 bucket, edit it's permissions and re-select Block All Public Access.
 
 # Test Your Pipeline
