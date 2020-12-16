@@ -54,10 +54,13 @@ git push origin --delete <branch name>
 ```git stash --include-untracked```
 
 ## List Stashes
-```git stash show```
+```git stash list```
 
 ## Apply Stash
 ```git stash apply```
 
 ## Remove Stash
 ```git stash drop```
+
+## Remove All Stashes
+```git stash clear```
