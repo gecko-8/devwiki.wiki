@@ -14,6 +14,15 @@
 **Note:** Remote name is typically "origin" but could be anything if you have multiple remotes setup.  
 ```git push <remote name> <branch name>```
 
+# Commit Management
+
+## List Commits
+**Note:** Listed from latest to oldest  
+```git log```
+
+## List Commits With Patch (Change) Data
+```git log -p```
+
 # Branch Management
 
 ## List Branches
