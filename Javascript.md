@@ -3,3 +3,7 @@ The home for all things Javascript.
 # Frameworks
 [Node.js](https://github.com/gecko-8/devwiki/wiki/Nodejs)  
 [Vue.js](https://github.com/gecko-8/devwiki/wiki/Vue.js)  
+
+# Guides
+[Pad Javascript String with A Character](https://github.com/gecko-8/devwiki/wiki/Pad-Javascript-String-With-A-Character)
+  
