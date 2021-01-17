@@ -42,10 +42,11 @@ Reference: [AWS Docs](https://docs.aws.amazon.com/AmazonS3/latest/dev/HostingWeb
 1. Find your bucket in the list and click it.
 1. Select the Properties tab.
 1. Click Static Website Hosting.
-1. Select "Use this bucket to host a website".
+1. Select Enable for Static Website Hosting.
+1. Select Host a Static Website under Hosting Type.
 1. Enter index.html for the Index document.
-1. Record the Endpoint url.
-1. Click Save.
+1. Click Save Changes.
+1. Scroll down to Static Website Hosting and record the Endpoint url.
 1. Click on the Permissions tab.
 1. Click Edit next to Block all public access.
 1. Add checks next to all but "Block public and cross-account access to buckets and objects through any public bucket or access point policies".
