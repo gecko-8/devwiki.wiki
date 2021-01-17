@@ -47,15 +47,11 @@ Reference: [AWS Docs](https://docs.aws.amazon.com/AmazonS3/latest/dev/HostingWeb
 1. Enter index.html for the Index document.
 1. Click Save Changes.
 1. Scroll down to Static Website Hosting and record the Endpoint url.
-1. Click on the Permissions tab.
-1. Click Edit next to Block all public access.
-1. Add checks next to all but "Block public and cross-account access to buckets and objects through any public bucket or access point policies".
-1. Click Save.
 
 ## Setup Permissions
 
 1. Click the Permissions tab.
-1. Click Bucket Policy.
+1. Click Edit next to Bucket Policy.
 1. Paste the following into the edit field, replacing <bucket name>.
 ```
 {
@@ -75,6 +71,9 @@ Reference: [AWS Docs](https://docs.aws.amazon.com/AmazonS3/latest/dev/HostingWeb
     ]
 }
 ```
+1. Click Save.
+1. Click Edit next to Block all public access.
+1. Add checks next to all but "Block public and cross-account access to buckets and objects through any public bucket or access point policies".
 1. Click Save.
 
 # Add buildspec.yml File
