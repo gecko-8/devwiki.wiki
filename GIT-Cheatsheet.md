@@ -57,6 +57,11 @@ git push origin --delete <branch name>
 
 ```git merge <source branch name>```
 
+# Remotes
+
+## Add a Remote
+```git remote add <remote name> <remote url>
+
 # Stashes
 
 ## Create Stash With All Untracked Files
