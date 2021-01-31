@@ -60,7 +60,7 @@ git push origin --delete <branch name>
 # Remotes
 
 ## Add a Remote
-```git remote add <remote name> <remote url>
+```git remote add <remote name> <remote url>```
 
 # Stashes
 
