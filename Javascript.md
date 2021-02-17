@@ -5,5 +5,6 @@ The home for all things Javascript.
 [Vue.js](https://github.com/gecko-8/devwiki/wiki/Vue.js)  
 
 # Guides
-[Pad Javascript String with A Character](https://github.com/gecko-8/devwiki/wiki/Pad-Javascript-String-With-A-Character)
-  
+[Pad Javascript String with A Character](https://github.com/gecko-8/devwiki/wiki/Pad-Javascript-String-With-A-Character)  
+[Convert Javascript Array of Strings to Comma Separated](https://github.com/gecko-8/devwiki/wiki/Convert-Javascript-Array-of-Strings-to-Comma-Separated)
+ 
