@@ -57,6 +57,14 @@ git push origin --delete <branch name>
 
 ```git merge <source branch name>```
 
+## Reset Branch
+```
+git reset --hard <commit hash>
+git push -f origin <branch name>  // Only needed if commits were pushed to remote
+```
+**IMPORTANT:** Don't do this if any other team members have pulled the changes from remote.  
+**NOTE:** If the branch is protected, the push won't work.
+
 # Remotes
 
 ## Add a Remote
