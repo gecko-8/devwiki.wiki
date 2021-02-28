@@ -86,3 +86,11 @@ git push -f origin <branch name>  // Only needed if commits were pushed to remot
 
 ## Remove All Stashes
 ```git stash clear```
+
+# Tags
+
+## Create Tag
+```git tag <tag name>```
+
+## Push Tag(s) to Remote
+```git push <remote> --tags```
