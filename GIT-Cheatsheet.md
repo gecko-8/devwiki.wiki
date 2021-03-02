@@ -94,3 +94,7 @@ git push -f origin <branch name>  // Only needed if commits were pushed to remot
 
 ## Push Tag(s) to Remote
 ```git push <remote> --tags```
+
+## Checkout a Tag
+```git checkout tags/<tag> -b <branch>```
+
