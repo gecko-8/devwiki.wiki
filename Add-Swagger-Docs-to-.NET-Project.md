@@ -1,5 +1,7 @@
 [Up](https://github.com/gecko-8/devwiki/wiki/Swagger)
 
+**NOTE:** Models project steps are optional. Basically do those steps to any project (other than the API project) that you want to use the Swashbuckle comments (///) in.
+
 # Add Swagger/Swashbuckle to Project
 
 1. Add Swashbuckle.AspNetCore package to API project
