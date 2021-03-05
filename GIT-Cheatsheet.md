@@ -98,3 +98,11 @@ git push -f origin <branch name>  // Only needed if commits were pushed to remot
 ## Checkout a Tag
 ```git checkout tags/<tag> -b <branch>```
 
+## Delete Local Only Tag
+```git tag -d <tag>```
+
+## Delete Local and Remote Tag
+```
+git tag -d <tag>
+git push --delete origin <tag>
+```
