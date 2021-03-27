@@ -14,6 +14,11 @@
 **Note:** Remote name is typically "origin" but could be anything if you have multiple remotes setup.  
 ```git push <remote name> <branch name>```
 
+# Repository Management
+
+## Clone Repository
+```git clone <url> <optional directory name>```
+
 # Commit Management
 
 ## List Commits
