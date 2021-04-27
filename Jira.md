@@ -1,4 +1,4 @@
-[up](https://github.com/gecko-8/devwiki/wiki/Other-Tools)
+[Up](https://github.com/gecko-8/devwiki/wiki/Other-Tools)
 
 # Guides
 
