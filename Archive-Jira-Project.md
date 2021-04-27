@@ -1,3 +1,5 @@
+[Up](https://github.com/gecko-8/devwiki/wiki/Jira)
+
 # Cloud
 
 The Cloud version of Jira doesn't have an explicit Archive feature. The following steps simulate it by "hiding" the "archived" projects.
