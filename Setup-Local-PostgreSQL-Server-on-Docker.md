@@ -8,7 +8,7 @@
     ```
 1. Create and run the container
     ```
-    docker run --name postgres-server -v /Data/Databases/Postgres:/var/lib/postgresql/data -e POSTGRES_PASSWORD=password -p 5432:5432 -d postgres:latest
+    docker run --name postgres-server -v /Data/Databases/Postgres:/var/lib/postgresql/data -e POSTGRES_PASSWORD=<password> -p 5432:5432 -d postgres:latest
     ```
     Note: This stores your data files in the folder /Data/Databases/Postgres. This can be changed to any location you want.
     Note: Default username will be “postgres”
