@@ -38,3 +38,6 @@
 
 ## Check Docker Time
 ```docker run -t node date```
+
+## Clear Build Cache
+```docker builder prune -a```
