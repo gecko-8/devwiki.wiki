@@ -5,6 +5,7 @@ The home for all things GIT
 [Cheatsheet](https://github.com/gecko-8/devwiki/wiki/GIT-Cheatsheet)
 
 # Guides
-[GIT SSH](https://github.com/gecko-8/devwiki/wiki/GIT-SSH)  
-[GIT .gitignore Cleanup](https://github.com/gecko-8/devwiki/wiki/GIT-.gitignore-cleanup)  
-[GIT Multiple Remotes](https://github.com/gecko-8/devwiki/wiki/GIT-Multiple-Remotes)  
+[SSH](https://github.com/gecko-8/devwiki/wiki/GIT-SSH)  
+[.gitignore Cleanup](https://github.com/gecko-8/devwiki/wiki/GIT-.gitignore-cleanup)  
+[Multiple Remotes](https://github.com/gecko-8/devwiki/wiki/GIT-Multiple-Remotes)  
+[Multiple Credentials On Windows](https://github.com/gecko-8/devwiki/wiki/GIT-Multiple-Credentials-On-Windows)  
