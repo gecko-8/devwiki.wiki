@@ -1,6 +1,6 @@
 # Problem
 
-If your using GIT on Windows there's a good chance your GIT credentials are being stored in the Windows Credentials manager. By default, the Windows Credentials manager will only store a single user credential for a particular GIT provider (Github, GitLab, CodeCommit, etc.). If you have multiple accounts on that provider this will lead to access errors.
+If your using GIT on Windows with HTTPS connections there's a good chance your GIT credentials are being stored in the Windows Credentials manager. By default, the Windows Credentials manager will only store a single user credential for a particular GIT provider (Github, GitLab, CodeCommit, etc.). If you have multiple accounts on that provider this will lead to access errors.
 
 # Fix
 
