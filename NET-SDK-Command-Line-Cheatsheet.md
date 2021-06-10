@@ -17,4 +17,7 @@ or
 or  
 ```dotnet restore <project name>```
 
+# Utilities
 
+## List Installed SDKs
+```dotnet --list-sdks```
