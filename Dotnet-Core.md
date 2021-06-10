@@ -1,4 +1,7 @@
+[Up](https://github.com/gecko-8/devwiki/wiki/Languages-Platforms)  
+
 # General Guides
+[.NET SDK Command Line Cheatsheet](https://github.com/gecko-8/devwiki/wiki/NET-SDK-Command-Line-Cheatsheet)  
 [Loading Environment Variables From .env File](https://github.com/gecko-8/devwiki/wiki/Loading-Environment-Variables-From-.env-File)  
 
 # Frameworks
