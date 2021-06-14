@@ -1,3 +1,5 @@
+[Up](https://github.com/gecko-8/devwiki/wiki/Visual-Studio)
+
 1. In Visual Studio, open the Options by clicking the Tools Menu and selecting Options.
 1. Scroll down to Container Tools
 1. Expand Container Tools
