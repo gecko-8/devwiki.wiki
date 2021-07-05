@@ -8,4 +8,5 @@ The home for all things GIT
 [SSH](https://github.com/gecko-8/devwiki/wiki/GIT-SSH)  
 [.gitignore Cleanup](https://github.com/gecko-8/devwiki/wiki/GIT-.gitignore-cleanup)  
 [Multiple Remotes](https://github.com/gecko-8/devwiki/wiki/GIT-Multiple-Remotes)  
-[Multiple Credentials On Windows](https://github.com/gecko-8/devwiki/wiki/GIT-Multiple-Credentials-On-Windows)  
+[Multiple Credentials On Windows](https://github.com/gecko-8/devwiki/wiki/GIT-Multiple-Credentials-On-Windows) 
+[Replace Branch With Another](https://github.com/gecko-8/devwiki/wiki/GIT-Replace-Branch-With-Another) 
