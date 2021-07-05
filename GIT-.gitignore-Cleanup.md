@@ -1,3 +1,5 @@
+[Up](https://github.com/gecko-8/devwiki/wiki/GIT)
+
 Use this guide if you have files in your GIT repository that should be ignored based on changes to you .gitignore file.
 
 1. Commit all changes including your .gitignore file.
