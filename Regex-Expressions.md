@@ -1,3 +1,5 @@
+[Up](https://github.com/gecko-8/devwiki/wiki/Other-Tools)
+
 # Password
 
 ## Alpha-numeric, 8-30 length  
