@@ -8,7 +8,6 @@
 
 # Tools
 [Docker Compose](https://github.com/gecko-8/devwiki/wiki/Docker-Compose)  
-[Kubernetes](https://github.com/gecko-8/devwiki/wiki/Kubernetes)  
 
 # Specific Images
 [MariaDB](https://github.com/gecko-8/devwiki/wiki/MariaDB-on-Docker)  
