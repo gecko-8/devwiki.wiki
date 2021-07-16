@@ -10,7 +10,7 @@
 [CodeCommit](https://github.com/gecko-8/devwiki/wiki/AWS-CodeCommit)  
 [CodePipeline](https://github.com/gecko-8/devwiki/wiki/AWS-CodePipeline)  
 [Elastic Beanstalk](https://github.com/gecko-8/devwiki/wiki/AWS-Elastic-Beanstalk)  
-[IAM](https://github.com/gecko-8/devwiki/wiki/AWS-IAM) 
+[IAM](https://github.com/gecko-8/devwiki/wiki/AWS-IAM)  
 [Lambda](https://github.com/gecko-8/devwiki/wiki/AWS-Lambda)  
 [S3](https://github.com/gecko-8/devwiki/wiki/AWS-S3)  
 
