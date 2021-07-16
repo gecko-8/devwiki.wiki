@@ -16,12 +16,11 @@ This is the minimum policy required for deployment from Visual Studio.
             "Effect": "Allow",
             "Action": [
                 "lambda:CreateFunction",
-                "iam:PassRole",
                 "lambda:GetFunctionConfiguration",
-                "lambda:UpdateFunctionCode"
+                "lambda:UpdateFunctionCode",
+                "lambda:ListEventSourceMappings"
             ],
             "Resource": [
-                "arn:aws:iam::748209819571:role/LambdaFunctionRole",
                 "arn:aws:lambda:ca-central-1:748209819571:function:*"
             ]
         },
@@ -30,6 +29,16 @@ This is the minimum policy required for deployment from Visual Studio.
             "Effect": "Allow",
             "Action": "lambda:ListEventSourceMappings",
             "Resource": "*"
+        },
+        {
+            "Sid": "VisualEditor2",
+            "Effect": "Allow",
+            "Action": [
+                "iam:PassRole"
+            ],
+            "Resource": [
+                "arn:aws:iam::748209819571:role/LambdaFunctionRole"
+            ]
         }
     ]
 }
