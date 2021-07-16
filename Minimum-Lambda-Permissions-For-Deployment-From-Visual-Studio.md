@@ -37,7 +37,7 @@ This is the minimum policy required for deployment from Visual Studio.
                 "iam:PassRole"
             ],
             "Resource": [
-                "arn:aws:iam::748209819571:role/LambdaFunctionRole"
+                "arn:aws:iam::748209819571:role/<Role Created Above>"
             ]
         }
     ]
