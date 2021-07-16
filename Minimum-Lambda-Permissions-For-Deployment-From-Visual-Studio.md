@@ -18,7 +18,8 @@ This is the minimum policy required for deployment from Visual Studio.
                 "lambda:CreateFunction",
                 "lambda:GetFunctionConfiguration",
                 "lambda:UpdateFunctionCode",
-                "lambda:ListEventSourceMappings"
+                "lambda:ListEventSourceMappings",
+                "lambda:InvokeFunction"
             ],
             "Resource": [
                 "arn:aws:lambda:ca-central-1:748209819571:function:*"
@@ -37,7 +38,7 @@ This is the minimum policy required for deployment from Visual Studio.
                 "iam:PassRole"
             ],
             "Resource": [
-                "arn:aws:iam::748209819571:role/<Role Created Above>"
+                "arn:aws:iam::748209819571:role/LambdaFunctionRole"
             ]
         }
     ]
