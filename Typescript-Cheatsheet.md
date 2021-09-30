@@ -30,3 +30,29 @@ let test: string[];
 Example:
 ```
 let test: string|number|boolean[];
+```
+
+## Enum
+Example:
+```
+enum Role {
+  ADMIN,
+  READ_ONLY,
+  AUTHOR
+}
+```
+
+### Specific Values
+Example:
+```
+enum Role {
+  ADMIN = 5,
+  READ_ONLY,
+  AUTHOR = 'Author'
+}
+```
+
+## Tuple (array with a specific number of values of specific types)
+Example:
+```
+let test: [number, string];
