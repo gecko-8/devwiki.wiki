@@ -1,3 +1,5 @@
+[Up](https://github.com/gecko-8/devwiki/wiki/Languages-Platforms)
+
 The home for all things Javascript.
 
 # Frameworks
