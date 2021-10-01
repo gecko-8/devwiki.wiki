@@ -29,7 +29,7 @@ let test: string[];
 ### Multi-type
 Example:
 ```
-let test: string|number|boolean[];
+test: string | number | boolean
 ```
 
 ## Enum
@@ -40,6 +40,12 @@ enum Role {
   READ_ONLY,
   AUTHOR
 }
+```
+
+## Literal (only specific values)
+Example:
+```
+test: 'value1' | 'value2'
 ```
 
 ### Specific Values
@@ -56,3 +62,11 @@ enum Role {
 Example:
 ```
 let test: [number, string];
+```
+
+# Type Aliases (Custom Types)
+Example:
+```
+type MultiType = number | string;
+function test(input1: MultiType) {...}
+```
