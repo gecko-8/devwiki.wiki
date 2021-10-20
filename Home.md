@@ -10,5 +10,3 @@ Welcome to my personal dev wiki! This is where I keep track of various bits and 
 [Operating Systems](https://github.com/gecko-8/devwiki/wiki/Operating-Systems)  
 [Other Tools](https://github.com/gecko-8/devwiki/wiki/Other-Tools)  
 [Software](https://github.com/gecko-8/devwiki/wiki/Software)  
-
-[Test Page](https://github.com/gecko-8/devwiki/wiki/Test-Page)  
