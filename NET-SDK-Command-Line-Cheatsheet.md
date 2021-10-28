@@ -21,3 +21,8 @@ or
 
 ## List Installed SDKs
 ```dotnet --list-sdks```
+
+## Add .gitignore File
+```dotnet new gitignore```
+
+
