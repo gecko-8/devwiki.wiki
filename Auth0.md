@@ -6,4 +6,4 @@
 
 ## Client Specific
 
-[Web - Custom Login Page](https://github.com/gecko-8/devwiki/wiki/Auth0-Web-Custom-Login-Page)  
+[Web: Custom Login Page](https://github.com/gecko-8/devwiki/wiki/Auth0-Web-Custom-Login-Page)  
