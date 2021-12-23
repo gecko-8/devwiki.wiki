@@ -1,3 +1,5 @@
+[Up](https://github.com/gecko-8/devwiki/wiki/AWS-SAM)  
+
 1. Open LambdaEntryPoint.cs
 1. Change class LambdaEntryPoint inherits from to Amazon.Lambda.AspNetCoreServer.APIGatewayHttpApiV2ProxyFunction
 1. Open serverless.template
