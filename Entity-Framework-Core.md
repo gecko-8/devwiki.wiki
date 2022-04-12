@@ -6,4 +6,4 @@
 
 # Guides
 
-[Dynamic Where Queries](https://github.com/gecko-8/devwiki/wiki/Entity-Framework-Core-Dynamic-Where-Queries)  
+[Dynamic Or Where Queries](https://github.com/gecko-8/devwiki/wiki/Entity-Framework-Core-Dynamic-Or-Where-Queries)  
