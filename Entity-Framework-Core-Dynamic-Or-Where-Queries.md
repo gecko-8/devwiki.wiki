@@ -62,3 +62,5 @@ var results = testData.Where(predicate.Compile());
 foreach(var result in results)
     Console.WriteLine(result);
 ```
+
+[Source](https://stackoverflow.com/a/2101561/836023)
