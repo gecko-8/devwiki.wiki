@@ -72,6 +72,9 @@ git push -f origin <branch name>  // Only needed if commits were pushed to remot
 **IMPORTANT:** Don't do this if any other team members have pulled the changes from remote.  
 **NOTE:** If the branch is protected, the push won't work.
 
+## Rename Branch
+```git branch -m <new name>```
+
 # Remotes
 
 ## Add a Remote
