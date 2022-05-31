@@ -31,6 +31,12 @@
 ## Build Image From Specific Dockerfile
 ```docker build --file <Dockerfile> --tag <image name>:<tag (often latest)> .```
 
+## Remove All Images Not Used by Another Image (Dangling)
+```docker image prune```
+
+## Remove All Images Not Used by a Container
+```docker image prune -a```
+
 # Volumes
 
 ## List All Images
