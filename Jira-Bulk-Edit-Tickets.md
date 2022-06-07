@@ -1,3 +1,5 @@
+[Up](https://github.com/gecko-8/devwiki/wiki/Jira)  
+
 1. Open the Issues page for the project
 1. Filter for the tickets you want to edit
 1. Click the ... button in the top right
