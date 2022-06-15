@@ -5,6 +5,9 @@
 [Javascript](https://github.com/gecko-8/devwiki/wiki/Javascript)  
 [Typescript](https://github.com/gecko-8/devwiki/wiki/Typescript)  
 
+# Infrastructure as Code
+[Terraform](https://github.com/gecko-8/devwiki/wiki/Terraform)  
+
 # Database
 [SQL](https://github.com/gecko-8/devwiki/wiki/SQL)  
 
