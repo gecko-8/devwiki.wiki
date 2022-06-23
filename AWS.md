@@ -2,6 +2,7 @@
 
 # General
 
+[Security Notes](https://github.com/gecko-8/devwiki/wiki/AWS-Security-Notes)  
 [Troubleshooting](https://github.com/gecko-8/devwiki/wiki/AWS-Troubleshooting)
 
 # Services
