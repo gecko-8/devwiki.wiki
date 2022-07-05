@@ -11,6 +11,7 @@
 [CloudFront](https://github.com/gecko-8/devwiki/wiki/AWS-CloudFront)  
 [CodeCommit](https://github.com/gecko-8/devwiki/wiki/AWS-CodeCommit)  
 [CodePipeline](https://github.com/gecko-8/devwiki/wiki/AWS-CodePipeline)  
+[Cognito](https://github.com/gecko-8/devwiki/wiki/AWS-Cognito)  
 [Elastic Beanstalk](https://github.com/gecko-8/devwiki/wiki/AWS-Elastic-Beanstalk)  
 [IAM](https://github.com/gecko-8/devwiki/wiki/AWS-IAM)  
 [Lambda](https://github.com/gecko-8/devwiki/wiki/AWS-Lambda)  
