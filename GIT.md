@@ -12,4 +12,6 @@ The home for all things GIT
 [.gitignore Cleanup](https://github.com/gecko-8/devwiki/wiki/GIT-.gitignore-cleanup)  
 [Multiple Remotes](https://github.com/gecko-8/devwiki/wiki/GIT-Multiple-Remotes)  
 [Multiple Credentials On Windows](https://github.com/gecko-8/devwiki/wiki/GIT-Multiple-Credentials-On-Windows)  
-[Replace Branch With Another](https://github.com/gecko-8/devwiki/wiki/GIT-Replace-Branch-With-Another) 
+[Replace Branch With Another](https://github.com/gecko-8/devwiki/wiki/GIT-Replace-Branch-With-Another)  
+[Combine Add, Commit, Push into One Command](https://github.com/gecko-8/devwiki/wiki/Combine-Add-Commit-Push-into-One-Command)  
+
