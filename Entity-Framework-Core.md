@@ -7,3 +7,4 @@
 # Guides
 
 [Dynamic Or Where Queries](https://github.com/gecko-8/devwiki/wiki/Entity-Framework-Core-Dynamic-Or-Where-Queries)  
+[Owned Entities](https://github.com/gecko-8/devwiki/wiki/Entity-Framework-Core-Owned-Entities)  
