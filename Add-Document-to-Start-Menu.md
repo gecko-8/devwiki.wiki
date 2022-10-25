@@ -4,6 +4,7 @@
 1. Select Create Shortcut Here from the menu that appears
 1. Right-click on the shortcut and select Properties
 1. In the Target field, add "explorer " to the beginning (outside any quotes)
+1. Click Apply
 1. Click Change Icon
 1. In the "Look for icons in this file" field, enter imageres.dll
 1. Select the icon you want
