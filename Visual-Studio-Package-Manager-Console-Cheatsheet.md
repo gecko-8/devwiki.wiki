@@ -15,7 +15,10 @@
 # Entity Framework
 
 ## Add Migration
-```Add-Migration <Migration Name> -Context ApplicationDbContext -Project <Migration Project> -StartupProject <Project Name>.Api```
+```Add-Migration <Migration Name> -Context ApplicationDbContext -Project <Migration Project> -StartupProject <Startup Project>.Api```
+
+## Add Migration with Custom Migration Folder
+```Add-Migration <Migration Name> -Context ApplicationDbContext -Project <Migration Project> -StartupProject <Startup Project> -OutputDir <Custom Folder Within Project>```
 
 ## Revert Migration (rollback database)
 ```Update-Database <Last Good Migration Name> -Context ApplicationDbContext -Project <Migration Project> -StartupProject <Project Name>.Api```
