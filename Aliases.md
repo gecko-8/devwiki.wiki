@@ -18,6 +18,8 @@ git config --global alias.<command name> '<command>'
 ### Usage
 ```git acp "<commit message>"```
 
+**Note**: If you get an "Authentication failed" error, manually do the "git push <remote> <branch>" command. This will trigger the authentication flow. The add/commit section will have worked fine.
+
 ## Delete a Branch from Local and Remote
 
 ### Windows
