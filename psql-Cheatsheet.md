@@ -1,0 +1,38 @@
+[Up](https://github.com/gecko-8/devwiki/wiki/psql)
+
+# Getting Help
+
+## Outside psql
+
+```psql --help```
+
+## Inside psql
+
+```help``` General Help  
+```\h``` SQL Command Help  
+```\?``` psql Command Help  
+
+# Connection
+
+```psql -h <localhost or IP> -p <port> -U <username> -d <database name>```  
+NOTE: Most parameters are optional  
+NOTE: Case is important!
+
+# Databases
+
+## List  
+```\l```
+
+## Connect  
+```\c <database name>```  
+
+# Tables
+
+## List Tables and Other Items  
+```\d```
+
+## List Just Tables  
+```\dt```
+
+## List Table Columns  
+```\d <table name>```
