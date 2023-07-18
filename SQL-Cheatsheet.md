@@ -17,6 +17,7 @@ CREATE TABLE <table name> (
     <column 2 name> <column 2 data type> <optional constraints>,
     ...
 )
+```
 
 ## Delete  
 ```DROP TABLE <table name>;```
@@ -31,5 +32,11 @@ INSERT INTO <table name> (
  ...)
 VALUES (<column 1 value>, <column 2 value>, ...);
 ```
+
+# Operators
+
+```=```, ```>```, ```<```, ```>=```, ```<=```, ```<>```
+
+ 
 
 
