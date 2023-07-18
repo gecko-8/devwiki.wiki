@@ -33,6 +33,37 @@ INSERT INTO <table name> (
 VALUES (<column 1 value>, <column 2 value>, ...);
 ```
 
+## SELECT  
+```SELECT <comma separated column names or *> FROM <database table>```
+
+### LIMIT or FETCH (take at most x rows)  
+NOTE: LIMIT is a Postgres keyword and FETCH is a SQL standard keyword  
+```SELECT * FROM <database table> LIMIT <number of rows>```  
+or  
+```SELECT * FROM <database table> FETCH FIRST <number of rows> ROW ONLY```
+
+### OFFSET (take rows starting at row x)
+```SELECT * FROM <database table> OFFSET <number of rows>```
+
+### LIMIT (or FETCH) and OFFSET (take x rows starting at row y)
+NOTE: LIMIT is a Postgres keyword and FETCH is a SQL standard keyword  
+```SELECT * FROM <database table> LIMIT <number of rows> OFFSET <number of rows>```  
+or  
+```SELECT * FROM <database table> FETCH FIRST <number of rows> ROW ONLY OFFSET <number of rows>```  
+
+### WHERE  
+```SELECT * FROM <database table> WHERE <condition>```  
+e.g. ```SELECT * FROM person WHERE first_name = 'Test'```
+
+### WHERE with AND/OR Operators  
+```SELECT * FROM <database table> WHERE <condition> AND <condition> OR <condition>...```  
+also with order of operations  
+```SELECT * FROM <database table> WHERE <condition> AND (<condition> OR <condition>)...```  
+
+### WHERE with IN Operator  
+```SELECT * FROM <database table> WHERE <column> IN (<comma separated options>)```  
+e.g. ```SELECT * FROM person WHERE country_of_origin IN ('Canada', 'United States', 'Ukraine')```
+
 # Operators
 
 ```=```, ```>```, ```<```, ```>=```, ```<=```, ```<>```
