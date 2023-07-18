@@ -64,6 +64,29 @@ also with order of operations
 ```SELECT * FROM <database table> WHERE <column> IN (<comma separated options>)```  
 e.g. ```SELECT * FROM person WHERE country_of_origin IN ('Canada', 'United States', 'Ukraine')```
 
+### WHERE with BETWEEN Operator  
+```SELECT * FROM <database table> WHERE <column> BETWEEN <type> <start condition> AND <end condition>```  
+e.g. ```SELECT * FROM person WHERE date_of_birth BETWEEN DATE '2022-01-01' AND '2022-12-31'```
+
+### WHERE with LIKE Operator  
+NOTE: % is a wildcard  
+```SELECT * FROM <database table> WHERE <column> LIKE <content to compare>```  
+e.g. ```SELECT * FROM person WHERE email LIKE '%.com'```
+
+### WHERE with ILIKE Operator  
+NOTE: Same as LIKE but ignores case  
+```SELECT * FROM <database table> WHERE <column> LIKE <content to compare>```  
+e.g. ```SELECT * FROM person WHERE email ILIKE '%.COM'```
+
+### WHERE with LIKE and _ Operator  
+NOTE: _ is a character placeholder  
+```SELECT * FROM <database table> WHERE <column> LIKE <content to compare>```  
+e.g. ```SELECT * FROM person WHERE email LIKE '%.___'``` Hint: Any 3 character domain ending
+
+### GROUP BY
+
+
+
 # Operators
 
 ```=```, ```>```, ```<```, ```>=```, ```<=```, ```<>```
