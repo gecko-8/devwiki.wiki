@@ -5,4 +5,4 @@
 [Snap Command Line Cheatsheet](https://github.com/gecko-8/devwiki/wiki/Snap-Command-Line-Cheatsheet)  
 
 # Tools  
-[sh]([Up](https://github.com/gecko-8/devwiki/wiki/sh)  
+[sh](https://github.com/gecko-8/devwiki/wiki/sh)  
