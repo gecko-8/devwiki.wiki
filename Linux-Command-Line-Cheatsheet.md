@@ -1,3 +1,5 @@
+[Up](https://github.com/gecko-8/devwiki/wiki/Linux)
+
 # File Management
 
 ## Copy Directory and Contents
