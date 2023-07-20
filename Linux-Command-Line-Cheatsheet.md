@@ -10,3 +10,11 @@ cp -r <src> <dest>
 rm -d -r <directory>
 ```
 
+# General
+
+## View CPU Usage  
+```
+top
+```
+
+
