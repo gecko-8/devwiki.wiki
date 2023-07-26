@@ -12,6 +12,12 @@ cp -r <src> <dest>
 rm -d -r <directory>
 ```
 
+## View Drive Usage  
+NOTE: -h outputs in "human-readable" values (GB, MB, etc.)  
+```
+df -h
+```
+
 # General
 
 ## View CPU Usage  
