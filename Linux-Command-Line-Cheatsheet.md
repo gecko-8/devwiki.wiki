@@ -1,5 +1,13 @@
 [Up](https://github.com/gecko-8/devwiki/wiki/Linux)
 
+# General  
+
+## Put Linux in Debug Mode  
+```set -x```
+
+## Take Linux Out Of Debug Mode  
+```set +x```
+
 # File Management
 
 ## Copy Directory and Contents
