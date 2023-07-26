@@ -20,6 +20,12 @@
 ## Open Ash Shell in Running Container (Alpine images)
 ```docker exec -it <container name> /bin/ash```
 
+## Stop All Containers  
+```docker ps -aq | xargs docker stop```
+
+## Stop and Remove All Containers  
+```docker ps -aq | xargs docker stop | xargs docker rm```
+
 # Images
 
 ## List All Images
