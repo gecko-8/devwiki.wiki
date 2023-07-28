@@ -22,18 +22,25 @@ CREATE TABLE <table name> (
 ## Delete  
 ```DROP TABLE <table name>```
 
-## Delete Constraint  
-```ALTER TABLE <table name> DROP CONSTRAINT <constraint name>```
+## Constraints
 
-## Add Primary Key  
+### Add Primary Key Constraint
 ```ALTER TABLE <table name> ADD PRIMARY KEY (<comma separated columns>)```
 
-## Add Constraint  
+### Add Constraint  
 ```ALTER TABLE <table name> ADD CONSTRAINT <constraint name> <constraint type> <any constraint parameters>```  
 e.g. ```ALTER TABLE <table name> ADD CONSTRAINT unique_email UNIQUE (email)```  
-or
+    or  
 ```ALTER TABLE <table name> ADD <constraint type> <any constraint parameters>```  
 NOTE: Database will automatically create a constraint name that may not be as readable
+
+### Delete Constraint  
+```ALTER TABLE <table name> DROP CONSTRAINT <constraint name>```
+
+### CHECK Constraint  
+```ALTER TABLE <table name> ADD CONSTRAINT <constraint name> CHECK (<allowed value comparison>)```  
+e.g. ```ALTER TABLE person ADD CONSTRAINT gender_constraint CHECK (gender == 'Male' OR gender == 'Female' OR gender == 'Other')```  
+e.g. ```ALTER TABLE product ADD CONSTRAINT price_constraint CHECK (price > 0)```  
 
 # Rows
 
@@ -45,6 +52,29 @@ INSERT INTO <table name> (
  ...)
 VALUES (<column 1 value>, <column 2 value>, ...)
 ```
+
+## Insert Ignoring Conflicts (nothing inserted)  
+```
+INSERT INTO <table name> (
+ <column 1 name>,
+ <column 2 name>,
+ ...)
+VALUES (<column 1 value>, <column 2 value>, ...)
+ON CONFLICT (<column1>, <column2>, ...) DO NOTHING;
+```  
+NOTE: ON CONFLICT columns must have UNIQUE constraints.
+
+## Insert But Take Latest in a Conflict (latest inserted)  
+```
+INSERT INTO <table name> (
+ <column 1 name>,
+ <column 2 name>,
+ ...)
+VALUES (<column 1 value>, <column 2 value>, ...)
+ON CONFLICT (<column1>, <column2>, ...) DO UPDATE SET <column1> = EXCLUDED.<column1>, <column2> = EXCLUDED.<column2>;
+```  
+NOTE: ON CONFLICT columns must have UNIQUE constraints.
+
 ## Update
 ```
 UPDATE <table name>
