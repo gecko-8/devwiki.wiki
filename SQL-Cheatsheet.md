@@ -3,10 +3,10 @@
 # Database
 
 ## Create  
-```CREATE DATABASE <database name>;```
+```CREATE DATABASE <database name>```
 
 ## Delete  
-```DROP DATABASE <database name>;```  
+```DROP DATABASE <database name>```  
 
 # Tables
 
@@ -20,7 +20,20 @@ CREATE TABLE <table name> (
 ```
 
 ## Delete  
-```DROP TABLE <table name>;```
+```DROP TABLE <table name>```
+
+## Delete Constraint  
+```ALTER TABLE <table name> DROP CONSTRAINT <constraint name>```
+
+## Add Primary Key  
+```ALTER TABLE <table name> ADD PRIMARY KEY (<comma separated columns>)```
+
+## Add Constraint  
+```ALTER TABLE <table name> ADD CONSTRAINT <constraint name> <constraint type> <any constraint parameters>```  
+e.g. ```ALTER TABLE <table name> ADD CONSTRAINT unique_email UNIQUE (email)```  
+or
+```ALTER TABLE <table name> ADD <constraint type> <any constraint parameters>```  
+NOTE: Database will automatically create a constraint name that may not be as readable
 
 # Rows
 
@@ -30,7 +43,13 @@ INSERT INTO <table name> (
  <column 1 name>,
  <column 2 name>,
  ...)
-VALUES (<column 1 value>, <column 2 value>, ...);
+VALUES (<column 1 value>, <column 2 value>, ...)
+```
+## Update
+```
+UPDATE <table name>
+SET <column1 name>=<column1 value>, ...
+WHERE <condition for row>
 ```
 
 ## SELECT  
@@ -83,7 +102,16 @@ NOTE: _ is a character placeholder
 ```SELECT * FROM <database table> WHERE <column> LIKE <content to compare>```  
 e.g. ```SELECT * FROM person WHERE email LIKE '%.___'``` Hint: Any 3 character domain ending
 
-### GROUP BY
+## Delete Row  
+```DELETE FROM <table name> WHERE <condition for row (e.g. id = 12>```
+
+## Group By Column  
+```SELECT <columns> FROM <table name> GROUP BY <column to group by>```  
+e.g. ```SELECT email, count(*) FROM person GROUP BY email```
+
+## Group By Column with Filter  
+```SELECT <columns> FROM <table name> GROUP BY <column to group by> HAVING <column condition>```  
+e.g. ```SELECT email, count(*) FROM person GROUP BY email HAVING COUNT(*) > 1```
 
 
 
