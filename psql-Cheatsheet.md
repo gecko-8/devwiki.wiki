@@ -41,3 +41,9 @@ NOTE: Case is important!
 
 ## List Table Columns  
 ```\d <table name>```
+
+# Export
+
+## Export to CSV  
+```\copy (<query>) TO '<path to file>' DELIMITER ',' CSV HEADER;```  
+e.g. ```\copy (SELECT * FROM person) TO '/home/jasonl/Desktop/sql/results.csv' DELIMITER ',' CSV HEADER;```
