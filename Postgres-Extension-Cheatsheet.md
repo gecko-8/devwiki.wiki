@@ -4,4 +4,4 @@
 ```SELECT * FROM pg_available_extensions```
 
 # Enable Extension  
-```CREATE EXTENSION IF NOT EXISTS '<extension name>'```
+```CREATE EXTENSION IF NOT EXISTS "<extension name>"```
