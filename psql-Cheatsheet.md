@@ -12,6 +12,11 @@
 ```\h``` SQL Command Help  
 ```\?``` psql Command Help  
 
+# General
+
+## Turn On/Off Expanded Display  
+```\x```
+
 # Connection
 
 ```psql -h <localhost or IP> -p <port> -U <username> -d <database name>```  
