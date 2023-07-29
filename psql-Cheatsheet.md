@@ -17,6 +17,9 @@
 ## Turn On/Off Expanded Display  
 ```\x```
 
+## List Available Functions  
+```\df```
+
 # Connection
 
 ```psql -h <localhost or IP> -p <port> -U <username> -d <database name>```  
