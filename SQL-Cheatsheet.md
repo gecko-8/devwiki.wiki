@@ -143,12 +143,13 @@ e.g. ```SELECT email, count(*) FROM person GROUP BY email```
 ```SELECT <columns> FROM <table name> GROUP BY <column to group by> HAVING <column condition>```  
 e.g. ```SELECT email, count(*) FROM person GROUP BY email HAVING COUNT(*) > 1```
 
-
-
 # Operators
 
 ```=```, ```>```, ```<```, ```>=```, ```<=```, ```<>```
 
- 
+# Sequences
+
+## Reset Sequence  
+```ALTER SEQUENCE <sequence name> RESTART WITH <new value>```
 
 
