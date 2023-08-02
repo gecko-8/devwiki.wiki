@@ -1,3 +1,5 @@
+[Up](https://github.com/gecko-8/devwiki/wiki/Vue.js)
+
 1. Inside your src folder, add a folder called "styles".
 2. Add a .scss file in that folder (we'll use _variables.scss in this example).
 3. Open your vue.config.js file at the root of your project (create it if necessary).
