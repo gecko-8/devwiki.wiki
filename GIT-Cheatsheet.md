@@ -116,3 +116,11 @@ git push -f origin <branch name>  // Only needed if commits were pushed to remot
 git tag -d <tag>
 git push --delete origin <tag>
 ```
+
+# Other Operations  
+
+## Remove All Changes From a Repo  
+```
+git reset –hard
+git clean -fxd
+```
