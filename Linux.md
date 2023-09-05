@@ -6,3 +6,6 @@
 
 # Tools  
 [sh](https://github.com/gecko-8/devwiki/wiki/sh)  
+
+# Guides  
+[System Resources](https://github.com/gecko-8/devwiki/wiki/Linux-System-Resources)
