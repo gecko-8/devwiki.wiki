@@ -56,5 +56,10 @@
 1. Push to remote with the following command:  
     ```git push --force-with-lease```  
     NOTE: --force-with-lease is better than --force since it checks for changes by anyone else first. Noone else SHOULD be changing your branch but you never know.
+1. If the above push doesn't work (maybe blocked by server), you can try the following instead:  
+    ```
+    git push origin --delete myFeature
+    git push origin myFeature
+    ```
 
 [Source](https://medium.com/@slamflipstrom/a-beginners-guide-to-squashing-commits-with-git-rebase-8185cf6e62ec)
