@@ -2,9 +2,11 @@
 
 **IMPORTANT:** Don't do this if anyone else is working on the same branch!
 
-1. Get the commit SHA1 for the commit you originally checked out from
+1. Get the commit SHA1 for the commit you originally checked out from (or you can just use "master" if that's your goal)
 1. Execute the following command:  
-    ```git rebase -i <SHA1 from above>```
+    ```git rebase -i <SHA1 from above>```  
+    or  
+    ```git rebase -i master```
 1. An editor will open with something like the following:  
 ```
  0 pick 60042c8 Add nav to application
