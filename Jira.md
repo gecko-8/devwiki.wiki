@@ -1,5 +1,9 @@
 [Up](https://github.com/gecko-8/devwiki/wiki/Other-Tools)
 
+# General  
+
+[Query Cheatsheet](https://github.com/gecko-8/devwiki/wiki/Jira-Query-Cheatsheet)  
+
 # Guides
 
 [Archive a Project](https://github.com/gecko-8/devwiki/wiki/Archive-Jira-Project)  
