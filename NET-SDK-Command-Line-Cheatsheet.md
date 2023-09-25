@@ -1,11 +1,21 @@
 [Up](https://github.com/gecko-8/devwiki/wiki/Dotnet-Core)  
 
+# Solution  
+
+## Create New Solution  
+```dotnet new sln```  Names the solution after the folder it's in  
+or  
+```dotnet new sln --name <solution name>```  
+
 # Projects
 
 ## Create New Project
 ```dotnet new <template>```  
 or  
-```dotnet new <template> -o <output folder>```
+```dotnet new <template> -o <output folder>```  e.g. template webapi, classlib, console, etc.
+
+## Add Project to Solution  
+```dotnet sln add <project folder>/<project file name>```  
 
 # Packages
 
