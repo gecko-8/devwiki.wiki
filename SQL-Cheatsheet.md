@@ -152,4 +152,14 @@ e.g. ```SELECT email, count(*) FROM person GROUP BY email HAVING COUNT(*) > 1```
 ## Reset Sequence  
 ```ALTER SEQUENCE <sequence name> RESTART WITH <new value>```
 
+# Schemas
+
+## List Schemas  
+```SELECT schema_name FROM information_schema.schemata```
+
+## Switch Schemas  
+```SET search_path TO <schema name>```
+
+## Delete Schema  
+```DROP SCHEMA <schema name> CASCADE```
 
