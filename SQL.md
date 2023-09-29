@@ -5,3 +5,8 @@
 # General
 
 [Cheatsheet](https://github.com/gecko-8/devwiki/wiki/SQL-Cheatsheet)  
+
+# PostgreSQL
+
+[Create Table with GUID Primary Key](https://github.com/gecko-8/devwiki/wiki/SQL-PostgreSQL-Create-Table-with-GUID-Primary-Key)  
+
