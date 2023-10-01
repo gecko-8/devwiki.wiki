@@ -1,0 +1,15 @@
+[Up](https://github.com/gecko-8/devwiki/wiki/Dotnet-Core)
+
+1. Edit your project file
+1. Add the following (ItemGroup is optional)  
+```
+<ItemGroup>
+  <EmbeddedResource Include="<path to files relative to project>\**\*.<file extension or *>" />
+</ItemGroup>
+```  
+Example (include all sql scripts in Scripts folder):  
+```
+<ItemGroup>
+  <EmbeddedResource Include="Scripts\**\*.sql" />
+</ItemGroup>
+```  
