@@ -6,7 +6,8 @@
     <ItemGroup>
       <EmbeddedResource Include="<path to files relative to project>\**\*.<file extension or *>" />
     </ItemGroup>
-    ```  
+    ```
+
     Example (include all sql scripts in Scripts folder):  
     ```
     <ItemGroup>
