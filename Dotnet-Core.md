@@ -5,6 +5,7 @@
 [Loading Environment Variables From .env File](https://github.com/gecko-8/devwiki/wiki/Loading-Environment-Variables-From-.env-File)  
 [Suppress a Warning Globally](https://github.com/gecko-8/devwiki/wiki/Suppress-A-Warning-Globally)  
 [Retrieving a Service From DI in Program.cs in .NET 6](https://github.com/gecko-8/devwiki/wiki/Dotnet-Core-Retrieving-a-Service-From-DI-in-Program.cs-in-.NET-6)    
+[Include All Files in Folder As Embedded Resources](https://github.com/gecko-8/devwiki/wiki/Dotnet-Core-Include-All-Files-In-Folder-As-Embedded-Resources)  
 
 # Frameworks
 
