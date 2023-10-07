@@ -8,4 +8,5 @@
 [sh](https://github.com/gecko-8/devwiki/wiki/sh)  
 
 # Guides  
-[System Resources](https://github.com/gecko-8/devwiki/wiki/Linux-System-Resources)
+[System Resources](https://github.com/gecko-8/devwiki/wiki/Linux-System-Resources)  
+[New Dev System Setup](https://github.com/gecko-8/devwiki/wiki/Linux-New-Dev-System-Setup)
