@@ -16,6 +16,8 @@ These instructions are written for a base of Debian 12 but will likely work with
 
 1. Install Flatpak and the store plugin with:  
     ```apt install flatpak gnome-software-plugin-flatpak```
+1. Add the Flathub repository:
+    ```sudo flatpak remote-add --if-not-exists flathub https://flathub.org/repo/flathub.flatpakrepo```
 
 # Snap
 
