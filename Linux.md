@@ -9,5 +9,5 @@
 
 # Guides  
 [System Resources](https://github.com/gecko-8/devwiki/wiki/Linux-System-Resources)  
-[New Dev System Setup](https://github.com/gecko-8/devwiki/wiki/Linux-New-Dev-System-Setup)
+[New Dev System Setup](https://github.com/gecko-8/devwiki/wiki/Linux-New-Dev-System-Setup)  
 [Remove Linux Dual-Boot](https://github.com/gecko-8/devwiki/wiki/Linux-Remove-Dual-Boot)  
