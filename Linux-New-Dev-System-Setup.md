@@ -24,6 +24,17 @@ These instructions are written for a base of Debian 12 but will likely work with
 1. Install Snap and the store plugin with:  
     ```apt install snapd gnome-software-plugin-snap```
 
+# Docker
+
+## Docker Engine
+
+1. Install following instructions here: [https://docs.docker.com/engine/install/debian/#install-using-the-repository](https://docs.docker.com/engine/install/debian/#install-using-the-repository)
+1. Perform the "Manage Docker as a non-root user" and "Configure Docker to start on boot with systemd" sections of the post-install instructions here: [https://docs.docker.com/engine/install/linux-postinstall/](https://docs.docker.com/engine/install/linux-postinstall/)
+
+## Docker Desktop
+
+1. Follow the install instructions here: [https://docs.docker.com/desktop/install/debian/](https://docs.docker.com/desktop/install/debian/)
+
 # VS Code
 
 IMPORTANT: If you install from Flatpak or Snap, VS Code will likely have issues with the integrated terminal.
