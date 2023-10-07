@@ -72,3 +72,11 @@ IMPORTANT: Be sure to use the -s switch to save the certificate
 1. You may need to run the following command to setup the credential storage:  
     ```git config --global credential.credentialStore secretservice```
 1. Install the .NET Tool method from here: [https://github.com/git-ecosystem/git-credential-manager/blob/release/docs/install.md#net-tool](https://github.com/git-ecosystem/git-credential-manager/blob/release/docs/install.md#net-tool)
+
+# PSQL
+
+1. Execute the following commands:
+    ```
+    sudo apt-get update
+    sudo apt-get install postgres-client
+    ```
