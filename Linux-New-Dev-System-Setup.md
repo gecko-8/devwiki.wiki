@@ -2,6 +2,16 @@
 
 These instructions are written for a base of Debian 12 but will likely work with small modification for any Debian based distribution.
 
+# Node.js
+
+## NVM
+
+1. Browse here and copy the latest Curl install command: [https://github.com/nvm-sh/nvm](https://github.com/nvm-sh/nvm)
+1. Execute that Curl command in your terminal.
+1. Once installed, browse to Node.js and record the latest LTS version number.
+1. In the terminal, execute the following command:  
+    ```nvm install <Node version>```
+
 # Flatpak
 
 1. Install Flatpak and the store plugin with:  
