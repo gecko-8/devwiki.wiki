@@ -124,3 +124,8 @@ git push --delete origin <tag>
 git reset –hard
 git clean -fxd
 ```
+
+### Retrieve Commit History of a File  
+```
+git log -p -- path/to/file
+```
