@@ -8,6 +8,9 @@
 ## Take Linux Out Of Debug Mode  
 ```set +x```
 
+## Refresh .bashrc  
+```source ~/.bashrc```
+
 # File Management
 
 ## Copy Directory and Contents
