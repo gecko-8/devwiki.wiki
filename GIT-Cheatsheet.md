@@ -89,7 +89,9 @@ git push -f origin <branch name>  // Only needed if commits were pushed to remot
 ```git stash list```
 
 ## Apply Stash
-```git stash apply```
+```git stash apply```  
+or  
+```git stash pop```  Applies stash and removes it
 
 ## Remove Stash
 ```git stash drop```
