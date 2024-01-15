@@ -21,6 +21,9 @@
 ## Clone Repository
 ```git clone <url> <optional directory name>```
 
+## Clone Repository at a Specific Branch  
+```git clone --branch <branch name> <url> <optional directory name>```
+
 # Commit Management
 
 ## List Commits
