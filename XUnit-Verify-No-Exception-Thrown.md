@@ -2,7 +2,7 @@
 
 ```
 //Act
-var exception = Record.Exception(() => callYourMethod());
+var exception = await Record.ExceptionAsync(() => callYourMethod());
 
 //Assert
 Assert.Null(exception);
