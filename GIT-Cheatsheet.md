@@ -56,6 +56,10 @@
 
 ```git checkout -b <branch name>```
 
+## Checkout File from Another Branch  
+**Note:** This is useful for restoring a file to it's original content (say after accidental change)  
+```git checkout origin/<other branch, e.g. master> <path to file>```
+
 ## Delete Branch
 ```
 git branch -d <branch name>
