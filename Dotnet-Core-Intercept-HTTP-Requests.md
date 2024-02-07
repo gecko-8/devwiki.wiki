@@ -1,4 +1,4 @@
-[Up](https://github.com/gecko-8/devwiki/wiki/Dotnet-Core)
+[Up](https://github.com/gecko-8/devwiki/wiki/Dotnet-Core)  
 
 1. Add a LoggingHandler class (can be named anything you want)
     ```
