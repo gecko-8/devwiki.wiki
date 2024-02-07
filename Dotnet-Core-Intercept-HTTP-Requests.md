@@ -33,7 +33,7 @@
         }
     }
     ```
-1. Add it as middleware to your HttpClient. E.g.  
+1. Add it as middleware to your HttpClient. E.g.
     ```
     HttpClient client = new HttpClient(new LoggingHandler(new HttpClientHandler()));
     var response = await _httpClient.SendAsync(request);
