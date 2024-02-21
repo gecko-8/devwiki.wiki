@@ -2,7 +2,7 @@
 
 All three:  
 * Are used in the pipe on a single source observable
-* Allow interaction with a second or more observable
+* Allow interaction with a second (inner) observable
 * Result in a new observable based on the original two
 
 ## concatMap  
