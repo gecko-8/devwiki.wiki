@@ -82,6 +82,13 @@ git push -f origin <branch name>  // Only needed if commits were pushed to remot
 ## Rename Branch
 ```git branch -m <new name>```
 
+## Squash Branch to Single Commit  
+This will create a single commit containing all changes from the branch  
+```
+git reset --soft $(git merge-base <base branch e.g. master> <your branch>)
+git push -f
+```
+
 # Remotes
 
 ## Add a Remote
