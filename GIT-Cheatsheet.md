@@ -88,6 +88,9 @@ This will create a single commit containing all changes from the branch
 git reset --soft $(git merge-base <base branch e.g. master> <your branch>)
 git push -f
 ```
+To summarize what that command does (in my limited understanding):  
+* "git merge-base master myBranch" finds the last commit that was common to both branches (most recent ancestor)
+* "git reset --soft <result from above>" combines all commits after the common ancestor from above, ready for commit.
 
 # Remotes
 
