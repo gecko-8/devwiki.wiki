@@ -33,6 +33,9 @@
 ## List Commits With Patch (Change) Data
 ```git log -p```
 
+## List Commits in Friendly Tree Structure  
+```git log --all --decorate --oneline```
+
 # Branch Management
 
 ## List Branches
