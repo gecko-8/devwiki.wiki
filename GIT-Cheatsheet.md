@@ -109,6 +109,9 @@ To summarize what that command does (in my limited understanding):
 ## Create Stash With All Untracked Files
 ```git stash --include-untracked```
 
+## Create Stash With Name  
+```git stash push -m "<name>"```
+
 ## List Stashes
 ```git stash list```
 
@@ -116,6 +119,11 @@ To summarize what that command does (in my limited understanding):
 ```git stash apply```  
 or  
 ```git stash pop```  Applies stash and removes it
+
+## Apply Stash by Name  
+```git stash apply stash^{/<name>}```  
+or  
+```git stash pop stash^{/<name>}```
 
 ## Remove Stash
 ```git stash drop```
