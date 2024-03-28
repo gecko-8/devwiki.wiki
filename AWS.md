@@ -9,6 +9,7 @@
 
 [CDK](https://github.com/gecko-8/devwiki/wiki/AWS-CDK)  
 [CloudFront](https://github.com/gecko-8/devwiki/wiki/AWS-CloudFront)  
+[CloudWatch](https://github.com/gecko-8/devwiki/wiki/AWS-CloudWatch)  
 [CodeCommit](https://github.com/gecko-8/devwiki/wiki/AWS-CodeCommit)  
 [CodePipeline](https://github.com/gecko-8/devwiki/wiki/AWS-CodePipeline)  
 [Cognito](https://github.com/gecko-8/devwiki/wiki/AWS-Cognito)  
