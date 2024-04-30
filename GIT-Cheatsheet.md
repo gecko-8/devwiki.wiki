@@ -74,8 +74,10 @@ git push origin --delete <branch name>
 
 ```git merge <source branch name>```
 
-## Abort Rebase
+## Abort Merge  
+```git merge --abort```
 
+## Abort Rebase  
 ```git rebase --abort```
 
 ## Reset Branch
