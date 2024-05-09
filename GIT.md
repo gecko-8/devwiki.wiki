@@ -13,7 +13,6 @@ The home for all things GIT
 [Multiple Remotes](https://github.com/gecko-8/devwiki/wiki/GIT-Multiple-Remotes)  
 [Rebase Branch To Single Commit](https://github.com/gecko-8/devwiki/wiki/GIT-Rebase-Branch-To-Single-Commit)  
 [Remember SSH in Powershell](https://github.com/gecko-8/devwiki/wiki/GIT-Remember-SSH-in-Powershell)  
-[Rename Branch](https://github.com/gecko-8/devwiki/wiki/GIT-Rename-Branch)  
 [Replace Branch With Another](https://github.com/gecko-8/devwiki/wiki/GIT-Replace-Branch-With-Another)  
 [Setup GIT Credential Manager on Linux](https://github.com/gecko-8/devwiki/wiki/GIT-Setup-GIT-Credential-Manager-on-Linux)  
 [SSH](https://github.com/gecko-8/devwiki/wiki/GIT-SSH)  
