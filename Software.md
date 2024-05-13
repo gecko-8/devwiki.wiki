@@ -2,6 +2,10 @@
 
 Here you'll find tips on various software tools.
 
+# Browsers  
+
+[Chrome/Chromium](https://github.com/gecko-8/devwiki/wiki/Chrome)  
+
 # Dev Environments
 
 [Visual Studio](https://github.com/gecko-8/devwiki/wiki/Visual-Studio)  
