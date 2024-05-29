@@ -36,4 +36,15 @@ df -h
 top
 ```
 
+# Apt
+
+## Prevent Updating of Package  
+```
+sudo apt-mark hold <package name>
+```
+
+## Re-enable Updating of Package  
+```
+sudo apt-mark unhold <package name>
+```
 
