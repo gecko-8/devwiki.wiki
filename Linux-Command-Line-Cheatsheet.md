@@ -23,6 +23,15 @@ cp -r <src> <dest>
 rm -d -r <directory>
 ```
 
+## Recursively Find Files by Name  
+```
+find <root folder> -name "<search term with wildcards>"
+```  
+e.g. Find all files beneath current directory with names ending with .env  
+```
+find . -name "*.env"
+```
+
 ## View Drive Usage  
 NOTE: -h outputs in "human-readable" values (GB, MB, etc.)  
 ```
