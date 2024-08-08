@@ -88,6 +88,10 @@ git push -f origin <branch name>  // Only needed if commits were pushed to remot
 **IMPORTANT:** Don't do this if any other team members have pulled the changes from remote.  
 **NOTE:** If the branch is protected, the push won't work.
 
+## Force Pull a Branch  
+This is useful for the rare occasion where GIT looks like it's pulling but you don't see the expected code/changes  
+```git reset --hard origin/<branch>```
+
 ## Rename Branch
 ```git branch -m <new name>```
 
