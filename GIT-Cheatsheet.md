@@ -90,7 +90,10 @@ git push -f origin <branch name>  // Only needed if commits were pushed to remot
 
 ## Force Pull a Branch  
 This is useful for the rare occasion where GIT looks like it's pulling but you don't see the expected code/changes  
-```git reset --hard origin/<branch>```
+```
+git fetch --all
+git reset --hard origin/<branch>
+```
 
 ## Rename Branch
 ```git branch -m <new name>```
