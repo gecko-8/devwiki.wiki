@@ -45,6 +45,14 @@ NOTE: Case is important!
 ## List Table Columns  
 ```\d <table name>```
 
+# Types
+
+## List Types  
+```\dT```
+
+## Get Details of Composite Type  
+```\d <type>```
+
 # Export
 
 ## Export to CSV  
