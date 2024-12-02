@@ -38,7 +38,7 @@ NOTE: Case is important!
 
 ## Get List of Custom Types  
 ```\dT```  
-or
+or  
 ```\dT+``` More information
 
 ## Get Details of Specific Data Type  
