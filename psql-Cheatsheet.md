@@ -34,6 +34,16 @@ NOTE: Case is important!
 ## Connect  
 ```\c <database name>```  
 
+# Data Types  
+
+## Get List of Custom Types  
+```\dT```  
+or
+```\dT+``` More information
+
+## Get Details of Specific Data Type  
+```\dT+ <data type>```
+
 # Tables
 
 ## List Tables and Other Items  
