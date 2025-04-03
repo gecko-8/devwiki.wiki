@@ -163,3 +163,10 @@ e.g. ```SELECT email, count(*) FROM person GROUP BY email HAVING COUNT(*) > 1```
 ## Delete Schema  
 ```DROP SCHEMA <schema name> CASCADE```
 
+# Performance
+
+## Get Query Execution Plan  
+```EXPLAIN <query>```
+
+## Get Query Execution Plan and Performance Test  
+```EXPLAIN ANALYZE <query>```
